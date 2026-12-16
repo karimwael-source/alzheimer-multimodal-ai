@@ -1,0 +1,123 @@
+{
+  "patients": 72,
+  "unique_patient_ids": 72,
+  "missing_cognitive_records": 0,
+  "source_class_descriptives": [
+    {
+      "cohort": "MiND",
+      "label": "CN",
+      "n": 12,
+      "female": 7,
+      "male": 5,
+      "age_years": {
+        "observed": 12,
+        "mean": 76.91666666666667,
+        "std": 4.231018216873469,
+        "min": 72.0,
+        "max": 86.0
+      },
+      "mmse": {
+        "observed": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "moca": {
+        "observed": 12,
+        "mean": 26.916666666666668,
+        "std": 2.274696116900546,
+        "min": 21.0,
+        "max": 30.0
+      }
+    },
+    {
+      "cohort": "MiND",
+      "label": "MCI",
+      "n": 24,
+      "female": 11,
+      "male": 13,
+      "age_years": {
+        "observed": 24,
+        "mean": 73.54166666666667,
+        "std": 5.405143819561597,
+        "min": 65.0,
+        "max": 87.0
+      },
+      "mmse": {
+        "observed": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "moca": {
+        "observed": 24,
+        "mean": 23.0,
+        "std": 2.7346409032202414,
+        "min": 17.0,
+        "max": 27.0
+      }
+    },
+    {
+      "cohort": "OASIS1",
+      "label": "AD",
+      "n": 24,
+      "female": 16,
+      "male": 8,
+      "age_years": {
+        "observed": 24,
+        "mean": 75.125,
+        "std": 7.479319313366982,
+        "min": 62.0,
+        "max": 88.0
+      },
+      "mmse": {
+        "observed": 24,
+        "mean": 25.458333333333332,
+        "std": 3.844580224348203,
+        "min": 15.0,
+        "max": 30.0
+      },
+      "moca": {
+        "observed": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "cohort": "OASIS1",
+      "label": "CN",
+      "n": 12,
+      "female": 9,
+      "male": 3,
+      "age_years": {
+        "observed": 12,
+        "mean": 76.83333333333333,
+        "std": 9.32087913658298,
+        "min": 63.0,
+        "max": 90.0
+      },
+      "mmse": {
+        "observed": 12,
+        "mean": 29.083333333333332,
+        "std": 1.4433756729740643,
+        "min": 25.0,
+        "max": 30.0
+      },
+      "moca": {
+        "observed": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      }
+    }
+  ],
+  "age_selection": "Age60orolder with recorded score; convenience selection ordered by originalID",
+  "cognitive_measurement": "Actual MMSE and MoCA retained separately; no numeric crosswalk or invented narrative",
+  "label_provenance": "MiND original neuropsychological group CN/MCI; OASIS original study documents probableAD for allCDR>0; noCDR input or inventedMCI",
+  "temporal_pairing": "OASIS MRI-sessionID join; MiND baseline participant record plus ses-placeboMRI, exact interval unavailable"
+}

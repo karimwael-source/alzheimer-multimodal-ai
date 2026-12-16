@@ -1,0 +1,2450 @@
+[
+  {
+    "patient_id": "MiND_sub-mindb100",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb100",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb100/ses-placebo/anat/sub-mindb100_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb100",
+      "clinical_patient_id": "MiND_sub-mindb100",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "b7a90bc94d8907340bfed044ee30e95db0dd9469abaebdf30735c2571f2fec5f"
+    },
+    "text": "Recorded sex male. Recorded age 74 years. Montreal Cognitive Assessment score 27.",
+    "clinical": {
+      "age_years": 74.0,
+      "sex": "male",
+      "moca": 27.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "b7a90bc94d8907340bfed044ee30e95db0dd9469abaebdf30735c2571f2fec5f"
+    ],
+    "pixel_sha256": "9185881ca06df13e09c1730684f9201fb56c6b82fd881ea3016863f2b3085bcd"
+  },
+  {
+    "patient_id": "MiND_sub-mindb105",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb105",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb105/ses-placebo/anat/sub-mindb105_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb105",
+      "clinical_patient_id": "MiND_sub-mindb105",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "36f2751ac28774356269140bbf3411145cde841d3af5b890ff198c2a6cee9184"
+    },
+    "text": "Recorded sex female. Recorded age 84 years. Montreal Cognitive Assessment score 30.",
+    "clinical": {
+      "age_years": 84.0,
+      "sex": "female",
+      "moca": 30.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "36f2751ac28774356269140bbf3411145cde841d3af5b890ff198c2a6cee9184"
+    ],
+    "pixel_sha256": "8c6a590ee44aae25dd102b6c0686444bfd0dc3249879ee0ac3aa5b17d9ddd29c"
+  },
+  {
+    "patient_id": "MiND_sub-mindb107",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb107",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb107/ses-placebo/anat/sub-mindb107_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb107",
+      "clinical_patient_id": "MiND_sub-mindb107",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "17fd6baf09ce75675a9f93f7ec6a0a15f65282a84c74f4568a79fc49707a2177"
+    },
+    "text": "Recorded sex male. Recorded age 76 years. Montreal Cognitive Assessment score 27.",
+    "clinical": {
+      "age_years": 76.0,
+      "sex": "male",
+      "moca": 27.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "17fd6baf09ce75675a9f93f7ec6a0a15f65282a84c74f4568a79fc49707a2177"
+    ],
+    "pixel_sha256": "b642d71722227a1da3be72280a005ce779844d34007de38946b3a8f37ce8389c"
+  },
+  {
+    "patient_id": "MiND_sub-mindb109",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb109",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb109/ses-placebo/anat/sub-mindb109_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb109",
+      "clinical_patient_id": "MiND_sub-mindb109",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "f07e5a1dbb1be124c5d09f7fa71574143d2ea0bd73706a1d24d8f671637c3242"
+    },
+    "text": "Recorded sex female. Recorded age 74 years. Montreal Cognitive Assessment score 29.",
+    "clinical": {
+      "age_years": 74.0,
+      "sex": "female",
+      "moca": 29.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "f07e5a1dbb1be124c5d09f7fa71574143d2ea0bd73706a1d24d8f671637c3242"
+    ],
+    "pixel_sha256": "3d02d3788d361dd0baf694a7dc9dc0f7d7339610d0a85b9a4f5d0b2457dfd91e"
+  },
+  {
+    "patient_id": "MiND_sub-mindb116",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb116",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb116/ses-placebo/anat/sub-mindb116_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb116",
+      "clinical_patient_id": "MiND_sub-mindb116",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "0d45b4b5862b3b6ec2905d2ef5a642dd61d6a45d7e4cadbc27abaa9cdced6945"
+    },
+    "text": "Recorded sex female. Recorded age 78 years. Montreal Cognitive Assessment score 28.",
+    "clinical": {
+      "age_years": 78.0,
+      "sex": "female",
+      "moca": 28.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "0d45b4b5862b3b6ec2905d2ef5a642dd61d6a45d7e4cadbc27abaa9cdced6945"
+    ],
+    "pixel_sha256": "f6fbe3b27b4ad2059d29fbd8f49353c351aefeeb51337663fbeedb54b4a5f354"
+  },
+  {
+    "patient_id": "MiND_sub-mindb118",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb118",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb118/ses-placebo/anat/sub-mindb118_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb118",
+      "clinical_patient_id": "MiND_sub-mindb118",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "44fd98ae312b413cc070c80bbd83e303ac8b45dcc3848faf24899149149f6b65"
+    },
+    "text": "Recorded sex female. Recorded age 75 years. Montreal Cognitive Assessment score 28.",
+    "clinical": {
+      "age_years": 75.0,
+      "sex": "female",
+      "moca": 28.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "44fd98ae312b413cc070c80bbd83e303ac8b45dcc3848faf24899149149f6b65"
+    ],
+    "pixel_sha256": "f541813e3d08b6d0a37710e99e11b6e5568abbdfc744c96febc7ae0cfdf623e4"
+  },
+  {
+    "patient_id": "MiND_sub-mindb123",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb123",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb123/ses-placebo/anat/sub-mindb123_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb123",
+      "clinical_patient_id": "MiND_sub-mindb123",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "3413ec89c8317836ca892e64681aef9190b4ec4475873afabbff5440af89bf2e"
+    },
+    "text": "Recorded sex female. Recorded age 74 years. Montreal Cognitive Assessment score 27.",
+    "clinical": {
+      "age_years": 74.0,
+      "sex": "female",
+      "moca": 27.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "3413ec89c8317836ca892e64681aef9190b4ec4475873afabbff5440af89bf2e"
+    ],
+    "pixel_sha256": "a88892ebbd1f6fdd2ba7ab621db726a8fabf8b2785d64082e3f27b2ee99d051e"
+  },
+  {
+    "patient_id": "MiND_sub-mindb127",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb127",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb127/ses-placebo/anat/sub-mindb127_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb127",
+      "clinical_patient_id": "MiND_sub-mindb127",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "41f6ac08ba3b8d84127851c47964c02b45f79904361b345444889b0972f56949"
+    },
+    "text": "Recorded sex female. Recorded age 75 years. Montreal Cognitive Assessment score 26.",
+    "clinical": {
+      "age_years": 75.0,
+      "sex": "female",
+      "moca": 26.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "41f6ac08ba3b8d84127851c47964c02b45f79904361b345444889b0972f56949"
+    ],
+    "pixel_sha256": "f44b40ab11aa51bc188128aad6900e54a01b365509b73ffeb9dfb6588ef43840"
+  },
+  {
+    "patient_id": "MiND_sub-mindb129",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb129",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb129/ses-placebo/anat/sub-mindb129_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb129",
+      "clinical_patient_id": "MiND_sub-mindb129",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "4d9ef759c5ed3adda63574fa9ac08a7659a1c9650be71ddf87526721e971b82a"
+    },
+    "text": "Recorded sex male. Recorded age 72 years. Montreal Cognitive Assessment score 27.",
+    "clinical": {
+      "age_years": 72.0,
+      "sex": "male",
+      "moca": 27.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "4d9ef759c5ed3adda63574fa9ac08a7659a1c9650be71ddf87526721e971b82a"
+    ],
+    "pixel_sha256": "2caa14db232a608a12154ddc63e897f6c3e1e5568044d8f67dd8d18a5cd0bca6"
+  },
+  {
+    "patient_id": "MiND_sub-mindb132",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb132",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb132/ses-placebo/anat/sub-mindb132_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb132",
+      "clinical_patient_id": "MiND_sub-mindb132",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "2a18b595f919d9946685a008b72c5d14d0506c121d9de828ccdd68cba61fe7da"
+    },
+    "text": "Recorded sex male. Recorded age 69 years. Montreal Cognitive Assessment score 22.",
+    "clinical": {
+      "age_years": 69.0,
+      "sex": "male",
+      "moca": 22.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "2a18b595f919d9946685a008b72c5d14d0506c121d9de828ccdd68cba61fe7da"
+    ],
+    "pixel_sha256": "f7dcdd88edf49419a17ee6aa3e34cb347548bc641873b77f68ba3fa132647166"
+  },
+  {
+    "patient_id": "MiND_sub-mindb133",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb133",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb133/ses-placebo/anat/sub-mindb133_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb133",
+      "clinical_patient_id": "MiND_sub-mindb133",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "c79a21721d3e6a6766c187bf2529837cd4d764bd8c93718a167f4bf318196f20"
+    },
+    "text": "Recorded sex male. Recorded age 76 years. Montreal Cognitive Assessment score 21.",
+    "clinical": {
+      "age_years": 76.0,
+      "sex": "male",
+      "moca": 21.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "c79a21721d3e6a6766c187bf2529837cd4d764bd8c93718a167f4bf318196f20"
+    ],
+    "pixel_sha256": "bf62d25828391772e4e2edfbd2a1aa9e94e0885542be5ad2ef337955bda7fc38"
+  },
+  {
+    "patient_id": "MiND_sub-mindb139",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb139",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb139/ses-placebo/anat/sub-mindb139_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb139",
+      "clinical_patient_id": "MiND_sub-mindb139",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "9e452e05a54556be6a42a4152c328a07729fb8bc0b631db914854ad034687162"
+    },
+    "text": "Recorded sex male. Recorded age 79 years. Montreal Cognitive Assessment score 28.",
+    "clinical": {
+      "age_years": 79.0,
+      "sex": "male",
+      "moca": 28.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "9e452e05a54556be6a42a4152c328a07729fb8bc0b631db914854ad034687162"
+    ],
+    "pixel_sha256": "c7dfaa01bbb97bb70cad6cc6707a6b41a525baee2a2c7b394cb02a3b60e6e52c"
+  },
+  {
+    "patient_id": "MiND_sub-mindb142",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "CN",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb142",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb142/ses-placebo/anat/sub-mindb142_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb142",
+      "clinical_patient_id": "MiND_sub-mindb142",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "598c303c4dcd790a3144bf6b2801612d82ff9db5ce49dd86de39a2d77a323901"
+    },
+    "text": "Recorded sex female. Recorded age 86 years. Montreal Cognitive Assessment score 25.",
+    "clinical": {
+      "age_years": 86.0,
+      "sex": "female",
+      "moca": 25.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "598c303c4dcd790a3144bf6b2801612d82ff9db5ce49dd86de39a2d77a323901"
+    ],
+    "pixel_sha256": "f4d8ac18b031d9f50486b24a1c076e75abbf634def8bffbc25ea4ac508123417"
+  },
+  {
+    "patient_id": "MiND_sub-mindb158",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb158",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb158/ses-placebo/anat/sub-mindb158_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb158",
+      "clinical_patient_id": "MiND_sub-mindb158",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "f29cd269c4504414935940877fd1eab2b02d38995233d93a2a852246079cb5fe"
+    },
+    "text": "Recorded sex female. Recorded age 75 years. Montreal Cognitive Assessment score 21.",
+    "clinical": {
+      "age_years": 75.0,
+      "sex": "female",
+      "moca": 21.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "f29cd269c4504414935940877fd1eab2b02d38995233d93a2a852246079cb5fe"
+    ],
+    "pixel_sha256": "ac5ccfb6b010d989f0481ecb72c31551a4a8828a2c0b2a520154b60f02aa80b5"
+  },
+  {
+    "patient_id": "MiND_sub-mindb220",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb220",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb220/ses-placebo/anat/sub-mindb220_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb220",
+      "clinical_patient_id": "MiND_sub-mindb220",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "9bc8e6d7badff928c71e58d6638ada45f9fbca77d443658a6519535e44db8d1c"
+    },
+    "text": "Recorded sex male. Recorded age 69 years. Montreal Cognitive Assessment score 17.",
+    "clinical": {
+      "age_years": 69.0,
+      "sex": "male",
+      "moca": 17.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "9bc8e6d7badff928c71e58d6638ada45f9fbca77d443658a6519535e44db8d1c"
+    ],
+    "pixel_sha256": "fce7e41f9e0e141a3de129a2342f39efd612f2b37bdfa3c07b8f7bc40723c1a4"
+  },
+  {
+    "patient_id": "MiND_sub-mindb251",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb251",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb251/ses-placebo/anat/sub-mindb251_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb251",
+      "clinical_patient_id": "MiND_sub-mindb251",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "c3d90bd8b0d57783dbc54eb7b0a32b562db4fe30b7db1304bb4cf66244997c8f"
+    },
+    "text": "Recorded sex male. Recorded age 71 years. Montreal Cognitive Assessment score 27.",
+    "clinical": {
+      "age_years": 71.0,
+      "sex": "male",
+      "moca": 27.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "c3d90bd8b0d57783dbc54eb7b0a32b562db4fe30b7db1304bb4cf66244997c8f"
+    ],
+    "pixel_sha256": "5fae4f97a2424b554e771622f8138e0a4dd1e6673e374e72efa006172d5f2905"
+  },
+  {
+    "patient_id": "MiND_sub-mindb275",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb275",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb275/ses-placebo/anat/sub-mindb275_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb275",
+      "clinical_patient_id": "MiND_sub-mindb275",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "f5ee5e8cd4be34d49cd1630c57d992e8888eb0756b7d56c14c4c5f4cd1e40fa9"
+    },
+    "text": "Recorded sex male. Recorded age 78 years. Montreal Cognitive Assessment score 25.",
+    "clinical": {
+      "age_years": 78.0,
+      "sex": "male",
+      "moca": 25.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "f5ee5e8cd4be34d49cd1630c57d992e8888eb0756b7d56c14c4c5f4cd1e40fa9"
+    ],
+    "pixel_sha256": "7b10d155393cc188e9a0c3536416ac8279e0490918a577da3d3b6c1f9caaf036"
+  },
+  {
+    "patient_id": "MiND_sub-mindb278",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindb278",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb278/ses-placebo/anat/sub-mindb278_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindb278",
+      "clinical_patient_id": "MiND_sub-mindb278",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "dc464554b5a203d44e24b9875d78a0bff8969e30eb7314597b74acf1c0d62eb6"
+    },
+    "text": "Recorded sex female. Recorded age 75 years. Montreal Cognitive Assessment score 24.",
+    "clinical": {
+      "age_years": 75.0,
+      "sex": "female",
+      "moca": 24.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "dc464554b5a203d44e24b9875d78a0bff8969e30eb7314597b74acf1c0d62eb6"
+    ],
+    "pixel_sha256": "177cad08233c246e8b2974d3fc7401ba27ef771cd73f757462d1d2e9216b99f2"
+  },
+  {
+    "patient_id": "MiND_sub-mindm310",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm310",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm310/ses-placebo/anat/sub-mindm310_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm310",
+      "clinical_patient_id": "MiND_sub-mindm310",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "a46cddb824249e1bb319a401480efd31e7e59cc699654edf31e2d5efbe83358c"
+    },
+    "text": "Recorded sex male. Recorded age 75 years. Montreal Cognitive Assessment score 22.",
+    "clinical": {
+      "age_years": 75.0,
+      "sex": "male",
+      "moca": 22.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "a46cddb824249e1bb319a401480efd31e7e59cc699654edf31e2d5efbe83358c"
+    ],
+    "pixel_sha256": "6b08bb1de716005aea8fd3e98abe0794b34932ae8c1e55144a73e0ef32881431"
+  },
+  {
+    "patient_id": "MiND_sub-mindm324",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm324",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm324/ses-placebo/anat/sub-mindm324_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm324",
+      "clinical_patient_id": "MiND_sub-mindm324",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "b68353885ef4b0a30cea3d4fc56b2bbb316230fae8de6562fa97e8a7fce2f49e"
+    },
+    "text": "Recorded sex male. Recorded age 69 years. Montreal Cognitive Assessment score 23.",
+    "clinical": {
+      "age_years": 69.0,
+      "sex": "male",
+      "moca": 23.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "b68353885ef4b0a30cea3d4fc56b2bbb316230fae8de6562fa97e8a7fce2f49e"
+    ],
+    "pixel_sha256": "66eaf1ac7ec9517ca51393f2f45c435de11a94dafb456ea7d8075b42ce86a340"
+  },
+  {
+    "patient_id": "MiND_sub-mindm351",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm351",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm351/ses-placebo/anat/sub-mindm351_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm351",
+      "clinical_patient_id": "MiND_sub-mindm351",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "a23e82dc85c54aa64252ef64d0c3c28593b54c7792c046c1069e0d9156ad52e1"
+    },
+    "text": "Recorded sex male. Recorded age 68 years. Montreal Cognitive Assessment score 24.",
+    "clinical": {
+      "age_years": 68.0,
+      "sex": "male",
+      "moca": 24.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "a23e82dc85c54aa64252ef64d0c3c28593b54c7792c046c1069e0d9156ad52e1"
+    ],
+    "pixel_sha256": "91dbcf7b4fcc96402e6324f9c616b10a61bae16f62515cd422b720cb10cc21e8"
+  },
+  {
+    "patient_id": "MiND_sub-mindm355",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm355",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm355/ses-placebo/anat/sub-mindm355_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm355",
+      "clinical_patient_id": "MiND_sub-mindm355",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "b9fbd97dcfd72da3c9f4b3ca55df427bd91274a1ec296090d73e840dbfd887a1"
+    },
+    "text": "Recorded sex male. Recorded age 74 years. Montreal Cognitive Assessment score 26.",
+    "clinical": {
+      "age_years": 74.0,
+      "sex": "male",
+      "moca": 26.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "b9fbd97dcfd72da3c9f4b3ca55df427bd91274a1ec296090d73e840dbfd887a1"
+    ],
+    "pixel_sha256": "ad0d415133891a7274379aa2e45c2d68e2fc313e785a7a05d75ba1c82fef6c00"
+  },
+  {
+    "patient_id": "MiND_sub-mindm363",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm363",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm363/ses-placebo/anat/sub-mindm363_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm363",
+      "clinical_patient_id": "MiND_sub-mindm363",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "246df7130865595317d02732699294b95a2b50cefe0138d4102b6de8005c4b2a"
+    },
+    "text": "Recorded sex male. Recorded age 68 years. Montreal Cognitive Assessment score 24.",
+    "clinical": {
+      "age_years": 68.0,
+      "sex": "male",
+      "moca": 24.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "246df7130865595317d02732699294b95a2b50cefe0138d4102b6de8005c4b2a"
+    ],
+    "pixel_sha256": "8023a1cf72d320fc4334c9b1b6ca13911789b415dc121eb5d7a6b13436aa4912"
+  },
+  {
+    "patient_id": "MiND_sub-mindm366",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm366",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm366/ses-placebo/anat/sub-mindm366_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm366",
+      "clinical_patient_id": "MiND_sub-mindm366",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "1cdb6026c5b3b27481c346bf9a49b8aaea1c8b526ed212fcc289f39353984e33"
+    },
+    "text": "Recorded sex female. Recorded age 78 years. Montreal Cognitive Assessment score 23.",
+    "clinical": {
+      "age_years": 78.0,
+      "sex": "female",
+      "moca": 23.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "1cdb6026c5b3b27481c346bf9a49b8aaea1c8b526ed212fcc289f39353984e33"
+    ],
+    "pixel_sha256": "5b5f6a6bd3ddb77be50473fe260cb50f0659db0fd9509a1980b001a3f4be94e6"
+  },
+  {
+    "patient_id": "MiND_sub-mindm368",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm368",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm368/ses-placebo/anat/sub-mindm368_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm368",
+      "clinical_patient_id": "MiND_sub-mindm368",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "4634cf7069c91e6de79e4bc55f4b3c44a4617484128e6f1bfe496b0dfdbb543e"
+    },
+    "text": "Recorded sex male. Recorded age 71 years. Montreal Cognitive Assessment score 26.",
+    "clinical": {
+      "age_years": 71.0,
+      "sex": "male",
+      "moca": 26.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "4634cf7069c91e6de79e4bc55f4b3c44a4617484128e6f1bfe496b0dfdbb543e"
+    ],
+    "pixel_sha256": "c45d4bfc0934b408580e839e23f78512c6f24e62bfa8ca8beb7131567aa3ea45"
+  },
+  {
+    "patient_id": "MiND_sub-mindm372",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm372",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm372/ses-placebo/anat/sub-mindm372_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm372",
+      "clinical_patient_id": "MiND_sub-mindm372",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "8deadd2bd8fa93eb232ef379d76ec7958c551e38060445a3508f81ff348084f4"
+    },
+    "text": "Recorded sex male. Recorded age 82 years. Montreal Cognitive Assessment score 18.",
+    "clinical": {
+      "age_years": 82.0,
+      "sex": "male",
+      "moca": 18.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "8deadd2bd8fa93eb232ef379d76ec7958c551e38060445a3508f81ff348084f4"
+    ],
+    "pixel_sha256": "040a717dcd88e98f6997d2cd99846bc5ad45fa8a3b26fd64bc9638104a11e8d2"
+  },
+  {
+    "patient_id": "MiND_sub-mindm373",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm373",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm373/ses-placebo/anat/sub-mindm373_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm373",
+      "clinical_patient_id": "MiND_sub-mindm373",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "753d8732e2761d6eefeaab074125de33e2d0b77ebf68fab6a7de3e9a6bf7b60c"
+    },
+    "text": "Recorded sex male. Recorded age 69 years. Montreal Cognitive Assessment score 24.",
+    "clinical": {
+      "age_years": 69.0,
+      "sex": "male",
+      "moca": 24.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "753d8732e2761d6eefeaab074125de33e2d0b77ebf68fab6a7de3e9a6bf7b60c"
+    ],
+    "pixel_sha256": "a67c5e6265b5437d86a09a3a94923512f738471e2688355205c211370c6b8e96"
+  },
+  {
+    "patient_id": "MiND_sub-mindm378",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm378",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm378/ses-placebo/anat/sub-mindm378_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm378",
+      "clinical_patient_id": "MiND_sub-mindm378",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "e83071c208ce31bc4ebdeda58022bf67e7df8cdfc00933db1385bb57a5dc50f7"
+    },
+    "text": "Recorded sex female. Recorded age 81 years. Montreal Cognitive Assessment score 20.",
+    "clinical": {
+      "age_years": 81.0,
+      "sex": "female",
+      "moca": 20.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "e83071c208ce31bc4ebdeda58022bf67e7df8cdfc00933db1385bb57a5dc50f7"
+    ],
+    "pixel_sha256": "0c86dc849bec76b99fc9b9ddfd1f65f1f14e26a1bd28f599969c8cb884b1f617"
+  },
+  {
+    "patient_id": "MiND_sub-mindm381",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm381",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm381/ses-placebo/anat/sub-mindm381_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm381",
+      "clinical_patient_id": "MiND_sub-mindm381",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "7ffa14031f395dde142d9e2f83244e721cfeda26f61050f6338ae8ae62c108eb"
+    },
+    "text": "Recorded sex female. Recorded age 87 years. Montreal Cognitive Assessment score 25.",
+    "clinical": {
+      "age_years": 87.0,
+      "sex": "female",
+      "moca": 25.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "7ffa14031f395dde142d9e2f83244e721cfeda26f61050f6338ae8ae62c108eb"
+    ],
+    "pixel_sha256": "3dedd4a6f921c6f9e2915bbeffe5ce1d3fcedd53ed8018d209a2af166ebfbfa9"
+  },
+  {
+    "patient_id": "MiND_sub-mindm382",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm382",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm382/ses-placebo/anat/sub-mindm382_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm382",
+      "clinical_patient_id": "MiND_sub-mindm382",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "a4274739749db9f31a49a6ccf124ddf8022552d3cb40d0cc5c431db6be14eafc"
+    },
+    "text": "Recorded sex female. Recorded age 71 years. Montreal Cognitive Assessment score 27.",
+    "clinical": {
+      "age_years": 71.0,
+      "sex": "female",
+      "moca": 27.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "a4274739749db9f31a49a6ccf124ddf8022552d3cb40d0cc5c431db6be14eafc"
+    ],
+    "pixel_sha256": "cef4eee505fe38ff46ecce11a0052c54c949ab1366da2b1f9e0e4a296a3fb53a"
+  },
+  {
+    "patient_id": "MiND_sub-mindm383",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm383",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm383/ses-placebo/anat/sub-mindm383_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm383",
+      "clinical_patient_id": "MiND_sub-mindm383",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "4fe5586cae1afd3792838d1dbe0e614dbfe5cd6f2cbffe9023780274d6df5e8e"
+    },
+    "text": "Recorded sex female. Recorded age 80 years. Montreal Cognitive Assessment score 26.",
+    "clinical": {
+      "age_years": 80.0,
+      "sex": "female",
+      "moca": 26.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "4fe5586cae1afd3792838d1dbe0e614dbfe5cd6f2cbffe9023780274d6df5e8e"
+    ],
+    "pixel_sha256": "7416ddc010371bd8e307382bb88a3a33557567c91dde9dced1dfd497384998a0"
+  },
+  {
+    "patient_id": "MiND_sub-mindm387",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm387",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm387/ses-placebo/anat/sub-mindm387_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm387",
+      "clinical_patient_id": "MiND_sub-mindm387",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "4e6e12377a853bd6cef0b4cdb41c254dbf82061dc70c3981694e8920150155a7"
+    },
+    "text": "Recorded sex female. Recorded age 74 years. Montreal Cognitive Assessment score 21.",
+    "clinical": {
+      "age_years": 74.0,
+      "sex": "female",
+      "moca": 21.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "4e6e12377a853bd6cef0b4cdb41c254dbf82061dc70c3981694e8920150155a7"
+    ],
+    "pixel_sha256": "fccd5d88010545ba8e12060796f3b76e821ab992eb3842d9913af79f77d08579"
+  },
+  {
+    "patient_id": "MiND_sub-mindm389",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm389",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm389/ses-placebo/anat/sub-mindm389_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm389",
+      "clinical_patient_id": "MiND_sub-mindm389",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "8943b7cde5d9e2d26edf78fe9fe3531cd50045c85bb17c3d95a472973bc7886b"
+    },
+    "text": "Recorded sex female. Recorded age 68 years. Montreal Cognitive Assessment score 19.",
+    "clinical": {
+      "age_years": 68.0,
+      "sex": "female",
+      "moca": 19.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "8943b7cde5d9e2d26edf78fe9fe3531cd50045c85bb17c3d95a472973bc7886b"
+    ],
+    "pixel_sha256": "f077f9fd988e007312155c8988768a1ba5e38c7115921300094104b8e77798ce"
+  },
+  {
+    "patient_id": "MiND_sub-mindm394",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm394",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm394/ses-placebo/anat/sub-mindm394_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm394",
+      "clinical_patient_id": "MiND_sub-mindm394",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "c3745e0b4c5485fd9a88e3900588a44945cb19f9a3e681c4301fd22b2f9165d5"
+    },
+    "text": "Recorded sex female. Recorded age 76 years. Montreal Cognitive Assessment score 21.",
+    "clinical": {
+      "age_years": 76.0,
+      "sex": "female",
+      "moca": 21.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "c3745e0b4c5485fd9a88e3900588a44945cb19f9a3e681c4301fd22b2f9165d5"
+    ],
+    "pixel_sha256": "696e25255aa4df94942700c3d88e4ea10a419273082a2ed3f63d2ab2bd0212c8"
+  },
+  {
+    "patient_id": "MiND_sub-mindm396",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm396",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm396/ses-placebo/anat/sub-mindm396_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm396",
+      "clinical_patient_id": "MiND_sub-mindm396",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "30dd5eb6831c8fc6e7e71959596ceedd1a773df8cb43988ab858cb81103d583e"
+    },
+    "text": "Recorded sex male. Recorded age 72 years. Montreal Cognitive Assessment score 24.",
+    "clinical": {
+      "age_years": 72.0,
+      "sex": "male",
+      "moca": 24.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "30dd5eb6831c8fc6e7e71959596ceedd1a773df8cb43988ab858cb81103d583e"
+    ],
+    "pixel_sha256": "a51189dec00b9a00acd69dfa4bbc45a7d4760612762288c3c525bc16529e6236"
+  },
+  {
+    "patient_id": "MiND_sub-mindm401",
+    "visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+    "label": "MCI",
+    "cohort": "MiND",
+    "provenance": {
+      "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+      "original_patient_id": "sub-mindm401",
+      "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm401/ses-placebo/anat/sub-mindm401_ses-placebo_T1w.nii.gz",
+      "clinical_source": "metadata/mind_participants.tsv",
+      "cognitive_instrument": "MoCA",
+      "cohort": "MiND",
+      "license": "CC0",
+      "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+      "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+      "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+      "mri_patient_id": "MiND_sub-mindm401",
+      "clinical_patient_id": "MiND_sub-mindm401",
+      "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+      "source_mri_sha256": "5903cec98270388d9bb29ea789c8acd8663593a68bbe127b3867b11e7f920017"
+    },
+    "text": "Recorded sex female. Recorded age 65 years. Montreal Cognitive Assessment score 23.",
+    "clinical": {
+      "age_years": 65.0,
+      "sex": "female",
+      "moca": 23.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "5903cec98270388d9bb29ea789c8acd8663593a68bbe127b3867b11e7f920017"
+    ],
+    "pixel_sha256": "29983863fb641d0e9a89bb76357d1f9b7a0cf748e78ca9ff49714201b44bfba8"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0001",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0001_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0001",
+      "clinical_patient_id": "OASIS1_OAS1_0001",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "621279777f3712f67896889be37dd225c86aaab57887d8ca2c9ffcdafa78972a",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 74 years. Mini Mental State Examination score 29.",
+    "clinical": {
+      "age_years": 74.0,
+      "sex": "female",
+      "mmse": 29.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "a0b7445b2474b80faca51c77db576bb8efca566f513d1c8aa143fc81d99b7ff2"
+    ],
+    "pixel_sha256": "f4ea401115a8f4b895bc7be941ab4a2d01b60e9380f41a4143f13e3675d32679"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0003",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0003_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0003",
+      "clinical_patient_id": "OASIS1_OAS1_0003",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "0fb5c9abbfb8814a30ad548b789a4059ea3c1bb49453fb2a5c412283e3dfd00f",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 73 years. Mini Mental State Examination score 27.",
+    "clinical": {
+      "age_years": 73.0,
+      "sex": "female",
+      "mmse": 27.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "e51befca049e3eae1533aa17e273dad17b3c7a91c1c7e8fcee127eed87d35544"
+    ],
+    "pixel_sha256": "6007da73b06a1dbbc8a5e8a4552c5a712757755278843b1f2326276f71ee7c6b"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0010",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0010_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0010",
+      "clinical_patient_id": "OASIS1_OAS1_0010",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "fbf224b6ace81c4e16d09fc4c05eece7fde81cb0d13558c9f740a0140908ee65",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex male. Recorded age 74 years. Mini Mental State Examination score 30.",
+    "clinical": {
+      "age_years": 74.0,
+      "sex": "male",
+      "mmse": 30.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "465581fc0419a066ccff414d78536454194a8d74e3f9c7a96039856843f741c7"
+    ],
+    "pixel_sha256": "b60f6c20323b4387a4cd9ef0748723f137bc4e94ee20e720e721e3f97bb089b1"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0013",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0013_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0013",
+      "clinical_patient_id": "OASIS1_OAS1_0013",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "14301d08b9c68ec8c9b1583dc7034acc5a86ce13cc4a77528d7dee0555a63c01",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 81 years. Mini Mental State Examination score 30.",
+    "clinical": {
+      "age_years": 81.0,
+      "sex": "female",
+      "mmse": 30.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "884fd8612c2e925bfa341a70606cf8bfe65d372b2011321bef9333cccff75f8b"
+    ],
+    "pixel_sha256": "8cece9c8ab4e42305c3b21ec1578fa45449f43dedfceca37c61febd6cf367d46"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0015",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0015_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0015",
+      "clinical_patient_id": "OASIS1_OAS1_0015",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "5717379b1dc56b4869d4e7d9cb22a5ef1ea2abe76a531148bd8e45699df6ac45",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex male. Recorded age 76 years. Mini Mental State Examination score 28.",
+    "clinical": {
+      "age_years": 76.0,
+      "sex": "male",
+      "mmse": 28.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "2442732699cbab97d0cb60b4178abc0792d7cdf912e1cb7bf3a3151788e0622f"
+    ],
+    "pixel_sha256": "9c039cd8020ac507dddca3355c925e8aa72269bac2878372f1954dfa9797298e"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0016",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0016_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0016",
+      "clinical_patient_id": "OASIS1_OAS1_0016",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "4d4ad7cf20a4705fa724c86858135efe1537454d25006ef7e39e77eb1d1430de",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex male. Recorded age 82 years. Mini Mental State Examination score 27.",
+    "clinical": {
+      "age_years": 82.0,
+      "sex": "male",
+      "mmse": 27.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "b38710ed6e304cf16849d37702c44a321c168981a463415121e46b427d4b3231"
+    ],
+    "pixel_sha256": "dbd3a40fbf20331b074c30450b72a988111868a2c83602c833b2e1435e7a1213"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0019",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0019_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0019",
+      "clinical_patient_id": "OASIS1_OAS1_0019",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "c00ab787bb97d049afeb7ca66761761709113d36922848dc27c699eaf3cc9b83",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 89 years. Mini Mental State Examination score 30.",
+    "clinical": {
+      "age_years": 89.0,
+      "sex": "female",
+      "mmse": 30.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "c436e68e0abfdc2daf91ae537e0ac2aae8c85500922127f22a2a629a063b90cb"
+    ],
+    "pixel_sha256": "86d1598be185ae936e9795f649f8fd8a43db51be64d5d9c207887eabb2fbe044"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0021",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0021_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0021",
+      "clinical_patient_id": "OASIS1_OAS1_0021",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "b5eca124d851dd95cc8da7d595ae956f5162e2bae6f524a05a70d2ab039212e0",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 80 years. Mini Mental State Examination score 23.",
+    "clinical": {
+      "age_years": 80.0,
+      "sex": "female",
+      "mmse": 23.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "b9ec89ae7cca2b0a33d597a7f8c15d7172e4de91082dde597371e90962b8ced2"
+    ],
+    "pixel_sha256": "fb4edac6e998bd48a3611e4e1b7cd7c33f24a2c3753b012b606de324b7348ac6"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0022",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0022_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0022",
+      "clinical_patient_id": "OASIS1_OAS1_0022",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "0980130f1265f881a1d07f024e637dedb8116dfe5e492a9cacdab46bad2112d5",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 69 years. Mini Mental State Examination score 23.",
+    "clinical": {
+      "age_years": 69.0,
+      "sex": "female",
+      "mmse": 23.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "ba42287e7291484dd6b6e6b173c9b097b6b5ca5a256448c231236db41736026b"
+    ],
+    "pixel_sha256": "430053a091b37bd66ffe7e6b1a1c223bc494a4716c0960ddf68ea0f7a2d72316"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0023",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0023_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0023",
+      "clinical_patient_id": "OASIS1_OAS1_0023",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "2a7f1f9a9841f61472314907f4fdd26ab28bef19973366a885d06bdf459814f3",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex male. Recorded age 82 years. Mini Mental State Examination score 27.",
+    "clinical": {
+      "age_years": 82.0,
+      "sex": "male",
+      "mmse": 27.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "dd7a30b713e580446732106b01cb01a9d364296c0c5a069059090dcfabbaf23c"
+    ],
+    "pixel_sha256": "72b340a80a7e3df3623101a245b606de6b938beababe3940e2bb523fdf120ea8"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0028",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0028_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0028",
+      "clinical_patient_id": "OASIS1_OAS1_0028",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "07f83d2f93124abfde37bb50b6fa8bbafe1ebfa9b7abee586d7dfb456dd8f585",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 86 years. Mini Mental State Examination score 27.",
+    "clinical": {
+      "age_years": 86.0,
+      "sex": "female",
+      "mmse": 27.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "d8d4d18fa5d0fc65ccd41b4ea9e727b94ca74b9660e4dd5f51ecc1627c0305a2"
+    ],
+    "pixel_sha256": "a7b8bf188844b6f089cb952bb78a8e3bfecaa943cc79f075fd03a39651da29c0"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0030",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0030_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0030",
+      "clinical_patient_id": "OASIS1_OAS1_0030",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "886a9a2b8145a32a80fbe616597a062e1fbc4e5d6ebe5a85681ebe0444bf1653",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 65 years. Mini Mental State Examination score 29.",
+    "clinical": {
+      "age_years": 65.0,
+      "sex": "female",
+      "mmse": 29.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "09fb60b5ada457c50f90ba065987bdbd4b391bd59a1649dddf418682904b31bd"
+    ],
+    "pixel_sha256": "a9965852ac95d5520bb9254a9e1ec03b5472775ef48ad9a57e1f3be943914350"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0031",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0031_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0031",
+      "clinical_patient_id": "OASIS1_OAS1_0031",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "10aaaf64ac16042c74ef78c89be25e5eae4146f5aea0e0c5603bd54dd52650f1",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex male. Recorded age 88 years. Mini Mental State Examination score 26.",
+    "clinical": {
+      "age_years": 88.0,
+      "sex": "male",
+      "mmse": 26.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "bf7069958dd194f40d70dbf09d601739fabfc64b626d56e13e30e463ef15df1d"
+    ],
+    "pixel_sha256": "53c4839190ea71518d2aed4852865026445993d95101d65a9fb3fee1e002c817"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0032",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0032_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0032",
+      "clinical_patient_id": "OASIS1_OAS1_0032",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "3a2f0b6e01700fb28f50230bfe830d9756998fb4a3c57fb29ce9336da8a76385",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex male. Recorded age 89 years. Mini Mental State Examination score 28.",
+    "clinical": {
+      "age_years": 89.0,
+      "sex": "male",
+      "mmse": 28.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "a6ddc6ac4cc85736ce334dfef50c8687386b2e7ed7b2d2190ef2cc6e3224937f"
+    ],
+    "pixel_sha256": "b89f1485e4e597c40aea00a4cd5303b19bb8f506173e7ca63e6ff6deea26b14c"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0033",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0033_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0033",
+      "clinical_patient_id": "OASIS1_OAS1_0033",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "54dfa9e281127eae18994c394cbbe7a3140027dc56a2e3488d537ee6f4fbe3c1",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 80 years. Mini Mental State Examination score 29.",
+    "clinical": {
+      "age_years": 80.0,
+      "sex": "female",
+      "mmse": 29.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "c5fdb7161963fa3451ce07334fb11209c6a0bd9ebc657888e98871d6b1ab2ae4"
+    ],
+    "pixel_sha256": "03210859ebc8cebb5a203a62ec80195c54b8178ba8fe172b00f49276356f8227"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0035",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0035_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0035",
+      "clinical_patient_id": "OASIS1_OAS1_0035",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "ade668996bbfab34d086a14e3d927ebf96edcfedc92b96ea69710e8e97f3720b",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 84 years. Mini Mental State Examination score 28.",
+    "clinical": {
+      "age_years": 84.0,
+      "sex": "female",
+      "mmse": 28.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "698e94e27e6780b1ba4b5f346dc605f0da7a65f17c2e8225b04110ee6c2bc981"
+    ],
+    "pixel_sha256": "76fd15c0932828bf7a009a5adaad7264985616ee12ee8b29e06de10ee3658c2b"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0039",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0039_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0039",
+      "clinical_patient_id": "OASIS1_OAS1_0039",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "1f737048f492bfdef64e0bed2e85952c9c1f2bb2a68be9bd54765a75b38b1800",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex male. Recorded age 70 years. Mini Mental State Examination score 29.",
+    "clinical": {
+      "age_years": 70.0,
+      "sex": "male",
+      "mmse": 29.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "dabba98143c21a1f65909718f8844f2a5b612745f1906c8ff9f28b7e7bb16956"
+    ],
+    "pixel_sha256": "a22180bb25d8d60ab95862a7be2e07572ccdd18a0fa042a6e16bb591d39224ea"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0041",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0041_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0041",
+      "clinical_patient_id": "OASIS1_OAS1_0041",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "4d529348b4cb22599689e655f72ace713743767ee5cd502937677f3bc2c49bf2",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 62 years. Mini Mental State Examination score 28.",
+    "clinical": {
+      "age_years": 62.0,
+      "sex": "female",
+      "mmse": 28.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "76eec1e118d0554290b759064d9d47f0c635bd693a19cefdb54d4c2f75535f2d"
+    ],
+    "pixel_sha256": "cd82c9d3c149efed7b04f71e5069eb31cb1d750911abf655e938b18fe4054f0c"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0042",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0042_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0042",
+      "clinical_patient_id": "OASIS1_OAS1_0042",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "f542259ed6cd94bd56f537dd6ff6907d6f62c0b3dd3b8631fca48ffa128c938a",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex male. Recorded age 80 years. Mini Mental State Examination score 29.",
+    "clinical": {
+      "age_years": 80.0,
+      "sex": "male",
+      "mmse": 29.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "d2e7e37e2db0e9b0829ca78c37975b97a2adb3358a7f3385f1b76ac09dd5f833"
+    ],
+    "pixel_sha256": "ec9b9f232a8264f3a9f726598b7098e526d9333c89e42d11124c7205a02fa2e2"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0046",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0046_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0046",
+      "clinical_patient_id": "OASIS1_OAS1_0046",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "12c93552a15d897cdce9015d005aa079dc0f15d5f811ef7271146f376756be78",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex male. Recorded age 64 years. Mini Mental State Examination score 22.",
+    "clinical": {
+      "age_years": 64.0,
+      "sex": "male",
+      "mmse": 22.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "e179bc0d919c9af58de6f11ca63a0756cf3bc811c6d52da62433db30688520b8"
+    ],
+    "pixel_sha256": "e987f7e34f159747d8d34861fde830f9643f764aab3b72480121da5183a2d1aa"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0052",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0052_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0052",
+      "clinical_patient_id": "OASIS1_OAS1_0052",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "0bb4a2d14fc0b9abeec96a261d7ad8b32a4fd6825cc56ac11bd98306de186844",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 78 years. Mini Mental State Examination score 23.",
+    "clinical": {
+      "age_years": 78.0,
+      "sex": "female",
+      "mmse": 23.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "993b34733d2f564044e7a07e46b0abdf35a9cccbe7f97522d87eed7f3b1cb2ae"
+    ],
+    "pixel_sha256": "a9f919b58b4339afbb8e98e39636d1030942c7b610285932daf085fcca374dc1"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0053",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0053_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0053",
+      "clinical_patient_id": "OASIS1_OAS1_0053",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "d4192397fe9c4c727db3cc68c0d4f3a3b7deb31754460286b4253129691d41f0",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 83 years. Mini Mental State Examination score 21.",
+    "clinical": {
+      "age_years": 83.0,
+      "sex": "female",
+      "mmse": 21.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "a48de3c301e6714f888e5b3aa612b6343d800f1e612a0e183cd85c8a9614c208"
+    ],
+    "pixel_sha256": "7aefacb858967101c76fb30249a3c5620aa32ffb611e16daec6d1380677d043a"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0056",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0056_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0056",
+      "clinical_patient_id": "OASIS1_OAS1_0056",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "be99c1fd7e5ed92b370601d6e1ec453a0661314e915afa95c4b146ff658b4a06",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 72 years. Mini Mental State Examination score 15.",
+    "clinical": {
+      "age_years": 72.0,
+      "sex": "female",
+      "mmse": 15.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "fac9b1fbbb86f4041ac4333bab47147260b9a7d924ee12a57a5123679e0e194f"
+    ],
+    "pixel_sha256": "ac81101ee43fed0897b3de33766f7d8b2d41e1fbb86511905a4f79dee96eb61d"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0060",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0060_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0060",
+      "clinical_patient_id": "OASIS1_OAS1_0060",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "2dc4a16ac3b3738b3b94c0de096ac39afb33ee5fc12ce7e9b663f31bbc2200db",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex male. Recorded age 79 years. Mini Mental State Examination score 29.",
+    "clinical": {
+      "age_years": 79.0,
+      "sex": "male",
+      "mmse": 29.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "99297a7fbe55e0ce14dcaaa08101b33146887a8bbde90abb3877d16124c999e0"
+    ],
+    "pixel_sha256": "3949fed35939156b1082674f08dd247799afa6a3075c07cf99f2d77057f27a5b"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0062",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0062_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0062",
+      "clinical_patient_id": "OASIS1_OAS1_0062",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "4a8f2c67d773c29d54f3af5f3fc62db069eccd633e2be73f394ae23ac59637f9",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 73 years. Mini Mental State Examination score 30.",
+    "clinical": {
+      "age_years": 73.0,
+      "sex": "female",
+      "mmse": 30.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "d769d61d727a5a6681ea7087ede41acca8a1c3bf05c3b0c5f04871f36f09b00e"
+    ],
+    "pixel_sha256": "bfcaf522433ecf492f0343082d1d2676fa568cbb8ccbf2b58070cb58411aa76c"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0064",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0064_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0064",
+      "clinical_patient_id": "OASIS1_OAS1_0064",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "34414a87d9ffc688c53f16974e2d25f1d0d359da6c436da06e7444959754b94b",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 77 years. Mini Mental State Examination score 29.",
+    "clinical": {
+      "age_years": 77.0,
+      "sex": "female",
+      "mmse": 29.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "98b6456ea6c97614b3246faca9c2876400fc3416fd6687ac0dae320c2f8a4bb8"
+    ],
+    "pixel_sha256": "c77711b303024155c5facff1b36ad7ea4b4236bea9deaa0d0a7e0a329efdceb4"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0065",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0065_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0065",
+      "clinical_patient_id": "OASIS1_OAS1_0065",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "8dce10901d68a4e1d7e4329734ad680e43a038b96843a85f1013ea1b65460f9b",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex male. Recorded age 90 years. Mini Mental State Examination score 25.",
+    "clinical": {
+      "age_years": 90.0,
+      "sex": "male",
+      "mmse": 25.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "0ec6a131f8a54331b4e2d67de92421a90025bbdfbca32731716efabd93e0792b"
+    ],
+    "pixel_sha256": "5bc12e8cf22c603bb1434acedde9dae1b6994fe348232d0bd566164560464f5d"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0066",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0066_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0066",
+      "clinical_patient_id": "OASIS1_OAS1_0066",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "5a45852ca76f3e3183549973352e35519ccb2e4a6d1a3098f5b5657a8cc97eec",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 66 years. Mini Mental State Examination score 28.",
+    "clinical": {
+      "age_years": 66.0,
+      "sex": "female",
+      "mmse": 28.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "0b8aa188d6819f022fc8cb56289ef808703e4ef4e3b5c486978abe0238996cb2"
+    ],
+    "pixel_sha256": "4a6e6c9f9dfbcec860f2eacb3789301cf646c9b7cc40f18be57f4f64a5a70339"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0067",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0067_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0067",
+      "clinical_patient_id": "OASIS1_OAS1_0067",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "d33dc8479a4095ef27d1b6f666913f68893d4b32214c6e856b3e74caa8932996",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 71 years. Mini Mental State Examination score 27.",
+    "clinical": {
+      "age_years": 71.0,
+      "sex": "female",
+      "mmse": 27.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "09ebe79d37dccf0bcb1ae150f0fba038258bfdfd0aa70c45e9dc351ebddc7e5e"
+    ],
+    "pixel_sha256": "07b5f66bca8cdd306f52a72e65065143c36f6e5203ec93ba124ef68f2c3be6d7"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0068",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0068_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0068",
+      "clinical_patient_id": "OASIS1_OAS1_0068",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "98c3a3e9e7dba572be1d7a49bd1bbfa771325b487595a2894725dd1862c399a9",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 67 years. Mini Mental State Examination score 30.",
+    "clinical": {
+      "age_years": 67.0,
+      "sex": "female",
+      "mmse": 30.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "6e2a931a1b7ffadde7d4ed065b55467b3c36de6dbea6d4209410f4930264f469"
+    ],
+    "pixel_sha256": "77cf6fd6b91ca889300958bafd92ff320e4fba316ba0e98b08ee7ad9b9bfad59"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0070",
+    "visit_id": "MR1",
+    "label": "CN",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0070_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0070",
+      "clinical_patient_id": "OASIS1_OAS1_0070",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "3163784fcdd57bf39773d27f048b5691500f2e77f12cfc4947655b03c744a5f9",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 63 years. Mini Mental State Examination score 30.",
+    "clinical": {
+      "age_years": 63.0,
+      "sex": "female",
+      "mmse": 30.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "facacbc9989e111e60a347a026e87fc6c933c9b0a34a99934ecce5741d8a266b"
+    ],
+    "pixel_sha256": "b531f26dc0d883c30aa12bf91daccf8291fe2c96542bd71d22324add14a8c8b5"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0073",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0073_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0073",
+      "clinical_patient_id": "OASIS1_OAS1_0073",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "dcdc9a8fe8e2fef000b6c6f55634eeb5b72d0249af1ea5483017ffd7012a6a5f",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 69 years. Mini Mental State Examination score 21.",
+    "clinical": {
+      "age_years": 69.0,
+      "sex": "female",
+      "mmse": 21.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "114a6391a767b848d8dda27b1a2681c191bc05e0c90d1f730c032377a71ae85c"
+    ],
+    "pixel_sha256": "6f537908b4f88b83d108cab5f2731cc73b3bc1325d8a253731619b98c9598330"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0082",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0082_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0082",
+      "clinical_patient_id": "OASIS1_OAS1_0082",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "6fae5bcee69a18284abb9c0da12a61bea8821b33bc555769210acaad935c3ce8",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 75 years. Mini Mental State Examination score 28.",
+    "clinical": {
+      "age_years": 75.0,
+      "sex": "female",
+      "mmse": 28.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "0b6d3e2493321a9a02efa48e50d6b394f9ad0289dbfc56fe4ba4d5c48e1e67cd"
+    ],
+    "pixel_sha256": "845f3fc6bea531c77aa499b9782919a13a1a6cbc9620673aad85024f390b6c8c"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0084",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0084_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0084",
+      "clinical_patient_id": "OASIS1_OAS1_0084",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "755c2005feaf9e3238cb03344181aa2e31b5c76187872bd12cd40753a59066b8",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 81 years. Mini Mental State Examination score 27.",
+    "clinical": {
+      "age_years": 81.0,
+      "sex": "female",
+      "mmse": 27.0
+    },
+    "split": "validation",
+    "mri_hashes": [
+      "7d5c08f1c1b55fb9d3ef6355f5553b5ffc4c6b10eb98a71380aa0546297883ee"
+    ],
+    "pixel_sha256": "2e652102c165de9ec8759426eb2a82a61d4417ca866100c41f6b37aba57d14eb"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0094",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0094_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0094",
+      "clinical_patient_id": "OASIS1_OAS1_0094",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "ef57ac4d36343a60abb03711feec1076050495cea4eddc942b2c654ff3327811",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 66 years. Mini Mental State Examination score 30.",
+    "clinical": {
+      "age_years": 66.0,
+      "sex": "female",
+      "mmse": 30.0
+    },
+    "split": "test",
+    "mri_hashes": [
+      "73f01a422fa07652e677da69568ba6b3a7c780433e5de22133bcbed526068f18"
+    ],
+    "pixel_sha256": "252f9cfc0a6fef0b7b65b8d5578f352b45593da5472f3ffd1c4d370d11a4a875"
+  },
+  {
+    "patient_id": "OASIS1_OAS1_0098",
+    "visit_id": "MR1",
+    "label": "AD",
+    "cohort": "OASIS1",
+    "provenance": {
+      "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+      "original_mri_url": "https://download.nrg.wustl.edu/data/",
+      "original_session_id": "OAS1_0098_MR1",
+      "clinical_source": "metadata/oasis_cross-sectional.csv",
+      "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+      "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+      "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+      "mri_patient_id": "OASIS1_OAS1_0098",
+      "clinical_patient_id": "OASIS1_OAS1_0098",
+      "mri_visit_id": "MR1",
+      "clinical_visit_id": "MR1",
+      "cognitive_instrument": "MMSE",
+      "cohort": "OASIS1",
+      "source_mri_sha256": "162f0ce61ce4a86a32d76f85b91d82972d14dce635f073ed95701e350676d3fc",
+      "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+    },
+    "text": "Recorded sex female. Recorded age 67 years. Mini Mental State Examination score 18.",
+    "clinical": {
+      "age_years": 67.0,
+      "sex": "female",
+      "mmse": 18.0
+    },
+    "split": "train",
+    "mri_hashes": [
+      "3693686529077adb6630e7072385fafc59810572b06838ee9709a435fdaf8095"
+    ],
+    "pixel_sha256": "c41c0eabf0afc1cde3c0c889b874928459232740438ef10406c2f85d16d197ff"
+  }
+]
