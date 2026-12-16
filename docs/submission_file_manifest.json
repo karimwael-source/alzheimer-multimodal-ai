@@ -1,0 +1,474 @@
+{
+  "authors": [
+    {
+      "name": "Ahmed Barakat",
+      "student_id": "202200168"
+    },
+    {
+      "name": "Karim Wael",
+      "student_id": "202202212"
+    }
+  ],
+  "task": "Exploratory CN/MCI/AD using real MRI and same-patient recorded cognitive assessments",
+  "limitations": [
+    "AD only OASIS1, MCI only MiND; cohort/instrument confounding",
+    "MiND exact assessment-to-MRI interval unavailable"
+  ],
+  "files": [
+    {
+      "path": "alzheimer/__init__.py",
+      "bytes": 74,
+      "sha256": "1a5f361bf46fbd2ed7e1d02f463a7cb427bd042f4dc27ca0339e8a6cd62633e2"
+    },
+    {
+      "path": "alzheimer/audit_data.py",
+      "bytes": 2230,
+      "sha256": "f3ef929c68d198d67a49842c91216376e38aa66becf4316e5e1186444a338595"
+    },
+    {
+      "path": "alzheimer/confounding.py",
+      "bytes": 3202,
+      "sha256": "4003a7753462394995b6893d81319939c3fb31491c39c622df5402957b87d05a"
+    },
+    {
+      "path": "alzheimer/data.py",
+      "bytes": 5589,
+      "sha256": "6615d3f83e196d30b25179d682f651e654b9804d3acc3c1694c5c068e36989cf"
+    },
+    {
+      "path": "alzheimer/evaluate.py",
+      "bytes": 5925,
+      "sha256": "a6bc10fec8803c4c1691c2337cd4bdbb3bf7484c08e4c951a0f0642a07372f9f"
+    },
+    {
+      "path": "alzheimer/features.py",
+      "bytes": 8269,
+      "sha256": "3a595b60b1061b49b4a49600bd199c8a1d7997239a80e038d0f743b418dc71a4"
+    },
+    {
+      "path": "alzheimer/infer.py",
+      "bytes": 2284,
+      "sha256": "e12be04083d781138ded7f40c7aa4d5bb3d10f649583d4c5626308e674765761"
+    },
+    {
+      "path": "alzheimer/learning.py",
+      "bytes": 1591,
+      "sha256": "c53a72931c8cceb7264ddfa2201f09dfdc7c16152eb9495b8d908bad930dbc6d"
+    },
+    {
+      "path": "alzheimer/metrics.py",
+      "bytes": 2603,
+      "sha256": "7a810b0e5db8d252b5dfcf77fcf0076db7779d748b5dd06556dfa73dced2ea45"
+    },
+    {
+      "path": "alzheimer/predict.py",
+      "bytes": 920,
+      "sha256": "782939231861d6cae5222e64846f8537f4665f7efc6f7fd26215aa960d60c34f"
+    },
+    {
+      "path": "alzheimer/train.py",
+      "bytes": 6921,
+      "sha256": "a323db469d75927685b764fc36bcf3f75fb2b3d879e1b4800add96386c622aa3"
+    },
+    {
+      "path": "Alzheimer_Colab.ipynb",
+      "bytes": 1251032,
+      "sha256": "cb023ea3a7c731f375042663989757e0fc65f24171c1e33bf309e5b12bc44b4f"
+    },
+    {
+      "path": "Alzheimer_Colab_Executed.ipynb",
+      "bytes": 416552,
+      "sha256": "8feb5a248669f073cc5742622dc220c11d2967026de9e3d4493930c1b8640e0b"
+    },
+    {
+      "path": "data/exploratory/metadata/identity_audit.json",
+      "bytes": 1477,
+      "sha256": "5a3232c8eda8966f967bf3fcabb58b6ad67a0b3dbe27f9f93e0f639f7f055db6"
+    },
+    {
+      "path": "data/exploratory/metadata/mind_dataset_description.json",
+      "bytes": 587,
+      "sha256": "cce1101a7d7a0c23bc240bdc7618f6e25ac405ab0b840f32362c19b3c7a6524a"
+    },
+    {
+      "path": "data/exploratory/metadata/mind_downloads.json",
+      "bytes": 12332,
+      "sha256": "331435d636657bbca8941ca0b8153b5417557ad0eb8c9b8302d70b6c2da65fc1"
+    },
+    {
+      "path": "data/exploratory/metadata/mind_participants.json",
+      "bytes": 3138,
+      "sha256": "cba221ee597d56fd2d658b84528b475640336f6c3f6af8e08da743631a63e90c"
+    },
+    {
+      "path": "data/exploratory/metadata/mind_participants.tsv",
+      "bytes": 28750,
+      "sha256": "056bf7c4d7d647ad4c96c75c78671bcd8de4d40a6bd426be88386066cc78cbbc"
+    },
+    {
+      "path": "data/exploratory/metadata/mind_README",
+      "bytes": 673,
+      "sha256": "ff54ad5457cc15ff04db91662c0a34db4499376478f5fc92dccb2e687e48816e"
+    },
+    {
+      "path": "data/exploratory/metadata/oasis_clinical_crosscheck.json",
+      "bytes": 391,
+      "sha256": "211c8d291b101d820ebfe0d1ed31a3f366ae362366c257a79785632db6ff5359"
+    },
+    {
+      "path": "data/exploratory/metadata/oasis_cross-sectional.csv",
+      "bytes": 21720,
+      "sha256": "059f0c5ea237a20e1455c2a22decac1224f542bf108d7befd0e12a9b48abfe57"
+    },
+    {
+      "path": "data/exploratory/metadata/oasis_disc1.json",
+      "bytes": 16475,
+      "sha256": "0c369ed9bd5b40ace5cb9192af3af768f8ebff18b9438b43c1b92139938c8bf5"
+    },
+    {
+      "path": "data/exploratory/metadata/oasis_disc2.json",
+      "bytes": 11273,
+      "sha256": "82d9bf09ba5ecfa03b3f3366a3adc8b7683a85ebd952e24bb52cac6bce27a65f"
+    },
+    {
+      "path": "data/exploratory/metadata/oasis_disc3.json",
+      "bytes": 3470,
+      "sha256": "0bb3592cf8570dda18955358be8e6ac9a1c86e2a1b030f9df48c0b49abd4f2e1"
+    },
+    {
+      "path": "data/exploratory/metadata/oasis_original_factsheet.pdf",
+      "bytes": 99660,
+      "sha256": "6c792f2db944e7610557fb5bb5689dc2430d0d5c9550ba597adaf9e7a01a4d2d"
+    },
+    {
+      "path": "data/exploratory/metadata/sources.json",
+      "bytes": 641,
+      "sha256": "9fe300dd7a2e403b91fa5050a4fd46d8d7109914955541c49f9394759b3e93b2"
+    },
+    {
+      "path": "data/exploratory/paired_manifest.json",
+      "bytes": 110556,
+      "sha256": "0a5362b387a63d02daaa706488ece91406b0c35e0b48f1134e1e444344444dfa"
+    },
+    {
+      "path": "data/processed/cohort_description.json",
+      "bytes": 2861,
+      "sha256": "2b021c6d0d5940dfd22d2ffd3ffb183594375babe0b3f36fabf2607471837df1"
+    },
+    {
+      "path": "data/processed/extraction.json",
+      "bytes": 84293,
+      "sha256": "2d7bd1bb1b17b31b4e188addd9c808b2fef7943885bc2be6cc5e258aa0edb2c9"
+    },
+    {
+      "path": "data/processed/features.npz",
+      "bytes": 673211,
+      "sha256": "617370691d5fd8e2fcde4a1643bc036d5c8594ae9b3a5a6a9916e4cc1accc072"
+    },
+    {
+      "path": "data/processed/patients.json",
+      "bytes": 122330,
+      "sha256": "6beeb267044af3395eb4f9cd96e2b1e1322930e2b0cbf25268a29f01f834b735"
+    },
+    {
+      "path": "docs/Ahmed_Barakat_Karim_Wael_Alzheimer_Report.docx",
+      "bytes": 154524,
+      "sha256": "4afeae2eaa17c0ff4753818813eee461e6aab27a0d88c15b2e4c4d9e0f282f5a"
+    },
+    {
+      "path": "docs/cloud_delivery.json",
+      "bytes": 896,
+      "sha256": "7a8c4401895b57a140826a83ffad9c4d93d6fc6b0c34ee369521008a98b2aae1"
+    },
+    {
+      "path": "docs/scientific_review.md",
+      "bytes": 2940,
+      "sha256": "497eb1679ee5890994bf7bfe0566be5a6accf5f1bee1c718eca0f77d9c83cde8"
+    },
+    {
+      "path": "docs/SUBMISSION_README.md",
+      "bytes": 1735,
+      "sha256": "5bb24c8fee153fd4dab10297eb7cc6a44cbf652ce8f8d9f6f4259da19a03e5b2"
+    },
+    {
+      "path": "models/seed_42/logistic_fusion.joblib",
+      "bytes": 4225,
+      "sha256": "2209c6767001691fb67d9fb692ec0ab5f0557341246cbd12acf95a5f704b2fdb"
+    },
+    {
+      "path": "models/seed_42/logistic_mri.joblib",
+      "bytes": 1119,
+      "sha256": "3aecdba5a3b7ec1de98bf714d4c215d57eccf2b99c3b2c06bcc38cecee1a96c7"
+    },
+    {
+      "path": "models/seed_42/logistic_text.joblib",
+      "bytes": 4031,
+      "sha256": "9ad4c3177b60ae20961677055164abcf50a94521343015d8f609f476e04d9ea1"
+    },
+    {
+      "path": "models/seed_42/neural_fusion.pt",
+      "bytes": 27819,
+      "sha256": "242cbcec747a064c7996a1b8cb88f26f4bcc57dbc3a51203e49d1be27bf7bf43"
+    },
+    {
+      "path": "models/seed_42/neural_mri.pt",
+      "bytes": 7607,
+      "sha256": "cfd77accdbafd2440a48ae347573d66baf16a0345acfe57092ae2d271b9d5ee3"
+    },
+    {
+      "path": "models/seed_42/neural_text.pt",
+      "bytes": 23109,
+      "sha256": "290babb3af6e785b81d98c726672e02bd41fe9dac34e058801966a51589dc300"
+    },
+    {
+      "path": "models/seed_42/preprocessing.joblib",
+      "bytes": 160738,
+      "sha256": "4920f825b4abb0dd6ba6173a8f3447c0cfe1b087b330bd0dd6280dda547622cf"
+    },
+    {
+      "path": "models/seed_43/neural_fusion.pt",
+      "bytes": 27819,
+      "sha256": "b664bd246a5b2c0511f240b4078472f9a4c56499020257dfaffd7bd57808db15"
+    },
+    {
+      "path": "models/seed_43/preprocessing.joblib",
+      "bytes": 160738,
+      "sha256": "4920f825b4abb0dd6ba6173a8f3447c0cfe1b087b330bd0dd6280dda547622cf"
+    },
+    {
+      "path": "models/seed_44/neural_fusion.pt",
+      "bytes": 27819,
+      "sha256": "ee82ae383c61dd91d51a852f5a5db8b2f86653c98f1a25cd20420c1a34647ea6"
+    },
+    {
+      "path": "models/seed_44/preprocessing.joblib",
+      "bytes": 160738,
+      "sha256": "4920f825b4abb0dd6ba6173a8f3447c0cfe1b087b330bd0dd6280dda547622cf"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12430,
+      "sha256": "f6cc767eca7169f14fec923c7976fd3ed91cf055dab8ff5d59e190470ec176af"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 193,
+      "sha256": "8aa3ff1558208b14e95a9c91d3f9e16d19646f081b8e7c68bc6e5a61203bca31"
+    },
+    {
+      "path": "results/scientific_review.md",
+      "bytes": 2940,
+      "sha256": "497eb1679ee5890994bf7bfe0566be5a6accf5f1bee1c718eca0f77d9c83cde8"
+    },
+    {
+      "path": "results/seed_42/cohort_metrics.csv",
+      "bytes": 806,
+      "sha256": "32605c00276baaf9941c65b17f05542dc92b36a3ac3d4ce4f6d5a6faa5547f36"
+    },
+    {
+      "path": "results/seed_42/config.json",
+      "bytes": 1282,
+      "sha256": "9e37441900da2a8c769a6168f1134d034ae93a394458d23087699a02506f24f3"
+    },
+    {
+      "path": "results/seed_42/confounding_audit.json",
+      "bytes": 7832,
+      "sha256": "0a1cfa4ceb41b5d6db6af2a30fdfc3de788f4b03a53a36337dc4983a0fbc2d22"
+    },
+    {
+      "path": "results/seed_42/detailed_metrics.json",
+      "bytes": 6195,
+      "sha256": "959153306d8351e1430e171a4e282038766edaaec6b95f7145a3ab7348fedd88"
+    },
+    {
+      "path": "results/seed_42/figures/confusion_matrices.png",
+      "bytes": 32279,
+      "sha256": "1b6eaf2faef2462d07d761054889cc0910d922aa4e72ba93a7b392dfa6affd1b"
+    },
+    {
+      "path": "results/seed_42/figures/learning_curves.png",
+      "bytes": 90731,
+      "sha256": "3010bd61e26b449f12c4370866f0b9a91f3beee06e5a6b7815478067d851107c"
+    },
+    {
+      "path": "results/seed_42/figures/model_comparison.png",
+      "bytes": 42594,
+      "sha256": "046bbef42e7b815d63e30cca0af38e620266042b1ab22ca917205e71e2fec129"
+    },
+    {
+      "path": "results/seed_42/independent_audit.json",
+      "bytes": 1311,
+      "sha256": "0a91298a29f39417bb9ad8cfa97cc1f1807990048e6d857c0e58c84fdefbeb34"
+    },
+    {
+      "path": "results/seed_42/logistic_fusion_predictions.csv",
+      "bytes": 6345,
+      "sha256": "cd74fcc7ba1d90ff50c7a6b587ed6b548f5fc1966c00e7e4c62cadc6929e00b1"
+    },
+    {
+      "path": "results/seed_42/logistic_mri_predictions.csv",
+      "bytes": 6321,
+      "sha256": "c8b7e5e2673897c8094d5483fe9b854b33c633d871f1b3253c4088f45021d6c6"
+    },
+    {
+      "path": "results/seed_42/logistic_text_predictions.csv",
+      "bytes": 6281,
+      "sha256": "fbc457504263f5ab1e2e8ed77213094a5dc8d0c2fe9957482e556ea5489b96f7"
+    },
+    {
+      "path": "results/seed_42/metrics.csv",
+      "bytes": 1231,
+      "sha256": "dfbdb3f89c9cf16857cd508d6699e8e6d71801557f364f196635bf672c2711f7"
+    },
+    {
+      "path": "results/seed_42/neural_fusion_history.csv",
+      "bytes": 4741,
+      "sha256": "dbe57d17857c2a387b2e5dc379e27ab96f24838c1abcbd03c5d94c139d511ef2"
+    },
+    {
+      "path": "results/seed_42/neural_fusion_predictions.csv",
+      "bytes": 4443,
+      "sha256": "794baff4440fd0e3c83c19ff658b974f96e73ac35f72284b89a3c0260a37762f"
+    },
+    {
+      "path": "results/seed_42/neural_mri_history.csv",
+      "bytes": 11625,
+      "sha256": "a12909f046b1e6523d73c9a875378e8ef90c30f55b04e5f955c79e7d3eade928"
+    },
+    {
+      "path": "results/seed_42/neural_mri_predictions.csv",
+      "bytes": 4529,
+      "sha256": "0165a4573e074f27256a5bc49d32900a60a394eba5d618cc7ab4364fc0d3fafd"
+    },
+    {
+      "path": "results/seed_42/neural_text_history.csv",
+      "bytes": 4251,
+      "sha256": "446fc22ae05aa23acc2effb534afb714e4b0917239614dcc92c1f419c2e7dcd0"
+    },
+    {
+      "path": "results/seed_42/neural_text_predictions.csv",
+      "bytes": 4407,
+      "sha256": "4c497f0930524fcf46da884185f2520cd5b193f84bf9be1687e1ac14bf83d7b2"
+    },
+    {
+      "path": "results/seed_42/paired_comparison.json",
+      "bytes": 315,
+      "sha256": "b33e353e377723b83732ef7917d3526e4df0908f238463561a7ed2c41094e5eb"
+    },
+    {
+      "path": "results/seed_42/report_evidence.json",
+      "bytes": 107201,
+      "sha256": "5a5768c5ff38b3846e842d535e5df93a13dadd8ab8b0561ba26a5f5f44a5b9f7"
+    },
+    {
+      "path": "results/seed_42/seed_sensitivity.csv",
+      "bytes": 146,
+      "sha256": "3c648976004fa9522fb66ebe3605e5979878c748e5ab86d2491f1d8483b8d3fa"
+    },
+    {
+      "path": "results/seed_42/selection.json",
+      "bytes": 1364,
+      "sha256": "48785915790f0aaefbd81bff4bedbbe39f7e155dc2908105974ebda591f7062a"
+    },
+    {
+      "path": "results/seed_42/verification.json",
+      "bytes": 3051,
+      "sha256": "ef9e1ba8c65162412f5594f8cfdd7c05a85f5f6e4f7a6937df5d6d2d2ba2ef22"
+    },
+    {
+      "path": "results/seed_42/verification_colab.json",
+      "bytes": 3051,
+      "sha256": "ef9e1ba8c65162412f5594f8cfdd7c05a85f5f6e4f7a6937df5d6d2d2ba2ef22"
+    },
+    {
+      "path": "results/seed_42/verification_local.json",
+      "bytes": 3285,
+      "sha256": "cbcd59181a6d32683ee7c28f11fc1ae93ebd6ce0049378bd088b76d65246f517"
+    },
+    {
+      "path": "results/seed_43/config.json",
+      "bytes": 1282,
+      "sha256": "386cab2c1205de7d59ca8d92f2e993a877ec01517b8c7d71d563768dde7e27e3"
+    },
+    {
+      "path": "results/seed_43/neural_fusion_history.csv",
+      "bytes": 4806,
+      "sha256": "b263473ffb9597d001d306663201be4756c24bec22783e738292f71346e52965"
+    },
+    {
+      "path": "results/seed_43/neural_fusion_predictions.csv",
+      "bytes": 4429,
+      "sha256": "d1f12c01d82a091bae20b0953296bb05e7535275a30f18f0b70b54c5c7092e02"
+    },
+    {
+      "path": "results/seed_43/selection.json",
+      "bytes": 376,
+      "sha256": "195cb60085754c0f607f4bd4e1b5bcc259f4ce2393e88ca3bdef1d0f69905c2e"
+    },
+    {
+      "path": "results/seed_44/config.json",
+      "bytes": 1282,
+      "sha256": "018d027980714a8b81dd95c25217393034839899d5e60978eeb80cec0397c45e"
+    },
+    {
+      "path": "results/seed_44/neural_fusion_history.csv",
+      "bytes": 4663,
+      "sha256": "4451b33280c925998612fe1074daa4a40b3f75986205f7b2395fb1655fefd6c5"
+    },
+    {
+      "path": "results/seed_44/neural_fusion_predictions.csv",
+      "bytes": 4438,
+      "sha256": "d9511a71f09fe2168e3fffcee81024f21d987686974eaac2a7aa56fcbdc03046"
+    },
+    {
+      "path": "results/seed_44/selection.json",
+      "bytes": 376,
+      "sha256": "1f954824526d00142a041e2e2336b904028f175177b374164140e92493493102"
+    },
+    {
+      "path": "scripts/acquire_exploratory.py",
+      "bytes": 7841,
+      "sha256": "200723aa3584ee4849ad4c4e4439ca71ba568cf5fec7dc4352bfbf8d13fa1223"
+    },
+    {
+      "path": "scripts/build_report.py",
+      "bytes": 20440,
+      "sha256": "b24772e9a739e5bfda650113f0ea88f876741e3944741e94cb49e8caa927577f"
+    },
+    {
+      "path": "scripts/create_colab_notebook.py",
+      "bytes": 7859,
+      "sha256": "fd24e2febf1c06ce3060414fd8f35ccc10f889277c02a61f0be27bfe4545459c"
+    },
+    {
+      "path": "scripts/independent_audit.py",
+      "bytes": 5345,
+      "sha256": "3e2dc19865482653cc780b8d8f7a052326159437e22e6c9b75249f9b8dc6aad0"
+    },
+    {
+      "path": "scripts/package_submission.py",
+      "bytes": 2471,
+      "sha256": "5e85d64cab3a171eaf1c65824636d6ec67ded0d3e8f8180f39152d178656a177"
+    },
+    {
+      "path": "scripts/prepare_dataset_parts.py",
+      "bytes": 1625,
+      "sha256": "110441cf4aca4cd3fd339b4b088fd8c533d7a8c049ea86dad131e5294270f6da"
+    },
+    {
+      "path": "scripts/prepare_exploratory.py",
+      "bytes": 6391,
+      "sha256": "a2a9112c6110af0d23877f5bf36ea81a6bcd41b628b7536517f43614e2aa296f"
+    },
+    {
+      "path": "scripts/verify_results.py",
+      "bytes": 3405,
+      "sha256": "9e0de6882fdfacabf06f4d230fda0aed1c6c2942819fdf6334d5d4aa6931ae48"
+    },
+    {
+      "path": "tests/test_contracts.py",
+      "bytes": 6050,
+      "sha256": "ae3cd6a38ca12d09b74469ec1ad834d08c7c6bf4a309a240f141b779a383aa8f"
+    }
+  ]
+}

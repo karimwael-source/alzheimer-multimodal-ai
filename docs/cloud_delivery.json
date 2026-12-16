@@ -1,0 +1,22 @@
+{
+  "authors": [
+    {
+      "name": "Ahmed Barakat",
+      "student_id": "202200168"
+    },
+    {
+      "name": "Karim Wael",
+      "student_id": "202202212"
+    }
+  ],
+  "drive_folder_url": "https://drive.google.com/drive/folders/1Ncl9j9zz5tSogJ7I9bM8_wlVu4fDyWUO",
+  "dataset_folder_id": "1YpZJU1mSCGXkd5Z958gL9yMjSDWkBfYp",
+  "dataset_folder_url": "https://drive.google.com/drive/folders/1YpZJU1mSCGXkd5Z958gL9yMjSDWkBfYp",
+  "dataset_uploaded": false,
+  "colab_notebook_url": "https://colab.research.google.com/drive/1rkIcUJkNQPZxOkPfAGOzFfu5AFlohMbF",
+  "status": "Actual Colab experiment complete: 72 patients, 11 contract tests passed and 8 saved-model replays passed",
+  "sharing_permissions_changed": false,
+  "results_verified": true,
+  "report_url": "https://docs.google.com/document/d/1FAGRcZhE38MRsVREIV9kCgkqE5ECXxtG/edit",
+  "report_file_id": "1FAGRcZhE38MRsVREIV9kCgkqE5ECXxtG"
+}
