@@ -1,0 +1,44 @@
+{
+  "models": {
+    "logistic_mri": {
+      "validation_macro_f1": 0.5982683982683983,
+      "validation_log_loss": 0.6162329378953934,
+      "validation_accuracy": 0.6428571428571429
+    },
+    "logistic_text": {
+      "validation_macro_f1": 0.6919191919191919,
+      "validation_log_loss": 0.7397843868380303,
+      "validation_accuracy": 0.7142857142857143
+    },
+    "logistic_fusion": {
+      "validation_macro_f1": 0.7601731601731602,
+      "validation_log_loss": 0.5716988360328986,
+      "validation_accuracy": 0.7857142857142857
+    },
+    "neural_mri": {
+      "validation_macro_f1": 0.6565656565656566,
+      "validation_log_loss": 0.5583524128406957,
+      "validation_accuracy": 0.7142857142857143,
+      "best_epoch": 153,
+      "parameters": 931
+    },
+    "neural_text": {
+      "validation_macro_f1": 0.6178451178451178,
+      "validation_log_loss": 0.7782255531593062,
+      "validation_accuracy": 0.6428571428571429,
+      "best_epoch": 30,
+      "parameters": 4803
+    },
+    "neural_fusion": {
+      "validation_macro_f1": 0.6919191919191919,
+      "validation_log_loss": 0.6845904510877384,
+      "validation_accuracy": 0.7142857142857143,
+      "best_epoch": 38,
+      "parameters": 5667
+    }
+  },
+  "best_unimodal": "logistic_text",
+  "selected_model": "logistic_fusion",
+  "fusion_model": "neural_fusion",
+  "seconds": 7.376927137374878
+}

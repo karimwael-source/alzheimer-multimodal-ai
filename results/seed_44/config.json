@@ -1,0 +1,46 @@
+{
+  "author": "Ahmed Barakat",
+  "student_id": "202200168",
+  "classes": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "seed": 44,
+  "split_seed": 42,
+  "authors": [
+    {
+      "name": "Ahmed Barakat",
+      "student_id": "202200168"
+    },
+    {
+      "name": "Karim Wael",
+      "student_id": "202202212"
+    }
+  ],
+  "task": "Original CN/MCI/AD patient diagnosis classification using MRI and real clinical/cognitive assessment text",
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "numpy": "2.4.6",
+  "sklearn": "1.6.1",
+  "feature_dimensions": [
+    8,
+    129
+  ],
+  "raw_mri_dimensions": 2560,
+  "pca": "Training-only standardized PCA up to8components, then training-only component scaling",
+  "learning_rate": 0.001,
+  "weight_decay": 0.05,
+  "dropout": 0.4,
+  "max_epochs": 300,
+  "patience": 40,
+  "batch_size": 16,
+  "projector_width": 32,
+  "head_width": 16,
+  "cnn_frozen": true,
+  "vit_frozen": true,
+  "stopping": "Minimum validation cross-entropy",
+  "selection": "Validation macroF1 then validation logloss, never test",
+  "clinical_text_origin": "Deterministic rendering of actual structured records, not clinician narrative",
+  "clinical_score_overlap": "Cognitive scores can overlap diagnosis criteria; sensitivity analysis excludes them where other records exist"
+}

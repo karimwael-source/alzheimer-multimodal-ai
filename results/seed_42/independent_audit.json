@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "source_records_joined": 72,
+  "clinical_scores_and_original_labels_verified": true,
+  "train_only_preprocessing_verified": true,
+  "split_counts": {
+    "train": {
+      "CN": 16,
+      "MCI": 14,
+      "AD": 14
+    },
+    "validation": {
+      "CN": 4,
+      "MCI": 5,
+      "AD": 5
+    },
+    "test": {
+      "CN": 4,
+      "MCI": 5,
+      "AD": 5
+    }
+  },
+  "local_checkpoint_checks": 8,
+  "environment": {
+    "python": "3.11.1",
+    "numpy": "2.2.6",
+    "sklearn": "1.6.1",
+    "torch": "2.5.1+cu121"
+  },
+  "limitations": [
+    "MiND exact assessment date unavailable.",
+    "Original OASIS probable AD mapping is not a harmonized modern diagnostic rule.",
+    "AD and MCI remain source-confounded."
+  ],
+  "fresh_mri_replay": {
+    "patient_id": "MiND_sub-mindb100",
+    "partition": "test",
+    "device": "cuda",
+    "feature_max_absolute_difference": 1.315772533416748e-05,
+    "probability_max_absolute_difference": 9.5367431640625e-07,
+    "predicted_class": "CN",
+    "probabilities": [
+      [
+        0.743528425693512,
+        0.192473903298378,
+        0.06399766355752945
+      ]
+    ],
+    "interpretation": "Reproducibility check on one existing held-out participant; not additional generalization evidence."
+  }
+}

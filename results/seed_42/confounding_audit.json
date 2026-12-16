@@ -1,0 +1,442 @@
+{
+  "title": "Source/instrument-only diagnostic, not an Alzheimer disease model",
+  "method": "Training-only class frequencies conditional on source; Laplace smoothing+1. No MRI or cognitive score is used.",
+  "instrument_equivalence": "In this assembled dataset, MMSE identifies OASIS1 and MoCA identifies MiND; therefore instrument-only and cohort-only predictions coincide.",
+  "rules": {
+    "MiND": {
+      "training_class_counts": [
+        8,
+        14,
+        0
+      ],
+      "class_probability": [
+        0.36,
+        0.6,
+        0.04
+      ]
+    },
+    "OASIS1": {
+      "training_class_counts": [
+        8,
+        0,
+        14
+      ],
+      "class_probability": [
+        0.36,
+        0.04,
+        0.6
+      ]
+    }
+  },
+  "test_metrics": {
+    "n": 14,
+    "accuracy": 0.7142857142857143,
+    "balanced_accuracy": 0.6666666666666666,
+    "macro_precision": 0.4761904761904762,
+    "macro_recall": 0.6666666666666666,
+    "macro_f1": 0.5555555555555556,
+    "macro_ovr_auc": 0.7592592592592592,
+    "log_loss": 0.6567758019848451,
+    "accuracy_wilson_low": 0.4535091567010681,
+    "accuracy_wilson_high": 0.8827862135542308,
+    "confusion_matrix": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        5
+      ]
+    ],
+    "per_class": [
+      {
+        "label": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+      },
+      {
+        "label": 1,
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1": 0.8333333333333334,
+        "support": 5
+      },
+      {
+        "label": 2,
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1": 0.8333333333333334,
+        "support": 5
+      }
+    ]
+  },
+  "cohort_class_split_counts": [
+    {
+      "cohort": "MiND",
+      "split": "train",
+      "counts": [
+        8,
+        14,
+        0
+      ]
+    },
+    {
+      "cohort": "MiND",
+      "split": "validation",
+      "counts": [
+        2,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "MiND",
+      "split": "test",
+      "counts": [
+        2,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "OASIS1",
+      "split": "train",
+      "counts": [
+        8,
+        0,
+        14
+      ]
+    },
+    {
+      "cohort": "OASIS1",
+      "split": "validation",
+      "counts": [
+        2,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "OASIS1",
+      "split": "test",
+      "counts": [
+        2,
+        0,
+        5
+      ]
+    }
+  ],
+  "limitation": "AD exists only in OASIS1 and MCI only in MiND. Random patient splitting preserves this shortcut. It cannot establish cross-cohort clinical generalization.",
+  "subgroup_metrics": [
+    {
+      "model": "neural_text",
+      "cohort": "MiND",
+      "n": 7,
+      "available_labels": "CN/MCI",
+      "accuracy": 0.5714285714285714,
+      "macro_f1_over_present_labels": 0.5333333333333333,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "model": "neural_text",
+      "cohort": "OASIS1",
+      "n": 7,
+      "available_labels": "CN/AD",
+      "accuracy": 0.7142857142857143,
+      "macro_f1_over_present_labels": 0.65,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "model": "logistic_fusion",
+      "cohort": "MiND",
+      "n": 7,
+      "available_labels": "CN/MCI",
+      "accuracy": 0.5714285714285714,
+      "macro_f1_over_present_labels": 0.5333333333333333,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "model": "logistic_fusion",
+      "cohort": "OASIS1",
+      "n": 7,
+      "available_labels": "CN/AD",
+      "accuracy": 0.5714285714285714,
+      "macro_f1_over_present_labels": 0.5333333333333333,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "model": "neural_mri",
+      "cohort": "MiND",
+      "n": 7,
+      "available_labels": "CN/MCI",
+      "accuracy": 0.7142857142857143,
+      "macro_f1_over_present_labels": 0.4166666666666667,
+      "confusion_matrix": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "model": "neural_mri",
+      "cohort": "OASIS1",
+      "n": 7,
+      "available_labels": "CN/AD",
+      "accuracy": 0.7142857142857143,
+      "macro_f1_over_present_labels": 0.4166666666666667,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "model": "logistic_text",
+      "cohort": "MiND",
+      "n": 7,
+      "available_labels": "CN/MCI",
+      "accuracy": 0.7142857142857143,
+      "macro_f1_over_present_labels": 0.65,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "model": "logistic_text",
+      "cohort": "OASIS1",
+      "n": 7,
+      "available_labels": "CN/AD",
+      "accuracy": 0.7142857142857143,
+      "macro_f1_over_present_labels": 0.65,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "model": "neural_fusion",
+      "cohort": "MiND",
+      "n": 7,
+      "available_labels": "CN/MCI",
+      "accuracy": 0.8571428571428571,
+      "macro_f1_over_present_labels": 0.7878787878787878,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "model": "neural_fusion",
+      "cohort": "OASIS1",
+      "n": 7,
+      "available_labels": "CN/AD",
+      "accuracy": 0.5714285714285714,
+      "macro_f1_over_present_labels": 0.36363636363636365,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "model": "logistic_mri",
+      "cohort": "MiND",
+      "n": 7,
+      "available_labels": "CN/MCI",
+      "accuracy": 0.7142857142857143,
+      "macro_f1_over_present_labels": 0.65,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "model": "logistic_mri",
+      "cohort": "OASIS1",
+      "n": 7,
+      "available_labels": "CN/AD",
+      "accuracy": 0.5714285714285714,
+      "macro_f1_over_present_labels": 0.36363636363636365,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "logistic_fusion": {
+    "n": 14,
+    "accuracy": 0.5714285714285714,
+    "balanced_accuracy": 0.5666666666666668,
+    "macro_precision": 0.611111111111111,
+    "macro_recall": 0.5666666666666668,
+    "macro_f1": 0.5777777777777778,
+    "macro_ovr_auc": 0.8629629629629628,
+    "log_loss": 0.630764144211394,
+    "accuracy_wilson_low": 0.3259064457965074,
+    "accuracy_wilson_high": 0.7861920109552588,
+    "confusion_matrix": [
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        0,
+        3
+      ]
+    ],
+    "per_class": [
+      {
+        "label": 0,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "f1": 0.4,
+        "support": 4
+      },
+      {
+        "label": 1,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666666,
+        "support": 5
+      },
+      {
+        "label": 2,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666666,
+        "support": 5
+      }
+    ]
+  },
+  "logistic_mri": {
+    "n": 14,
+    "accuracy": 0.6428571428571429,
+    "balanced_accuracy": 0.6166666666666667,
+    "macro_precision": 0.6,
+    "macro_recall": 0.6166666666666667,
+    "macro_f1": 0.6043290043290044,
+    "macro_ovr_auc": 0.799074074074074,
+    "log_loss": 0.6571119845515313,
+    "accuracy_wilson_low": 0.38764423103907397,
+    "accuracy_wilson_high": 0.8365526824644587,
+    "confusion_matrix": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        4
+      ]
+    ],
+    "per_class": [
+      {
+        "label": 0,
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1": 0.2857142857142857,
+        "support": 4
+      },
+      {
+        "label": 1,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "support": 5
+      },
+      {
+        "label": 2,
+        "precision": 0.6666666666666666,
+        "recall": 0.8,
+        "f1": 0.7272727272727273,
+        "support": 5
+      }
+    ]
+  },
+  "logistic_text": {
+    "n": 14,
+    "accuracy": 0.7142857142857143,
+    "balanced_accuracy": 0.7000000000000001,
+    "macro_precision": 0.7000000000000001,
+    "macro_recall": 0.7000000000000001,
+    "macro_f1": 0.7000000000000001,
+    "macro_ovr_auc": 0.8805555555555555,
+    "log_loss": 0.7513729952823891,
+    "accuracy_wilson_low": 0.4535091567010681,
+    "accuracy_wilson_high": 0.8827862135542308,
+    "confusion_matrix": [
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        4
+      ]
+    ],
+    "per_class": [
+      {
+        "label": 0,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "support": 4
+      },
+      {
+        "label": 1,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "support": 5
+      },
+      {
+        "label": 2,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "support": 5
+      }
+    ]
+  },
+  "neural_fusion": {
+    "n": 14,
+    "accuracy": 0.7142857142857143,
+    "balanced_accuracy": 0.6833333333333332,
+    "macro_precision": 0.6666666666666666,
+    "macro_recall": 0.6833333333333332,
+    "macro_f1": 0.6565656565656566,
+    "macro_ovr_auc": 0.9120370370370371,
+    "log_loss": 0.5189287014903824,
+    "accuracy_wilson_low": 0.4535091567010681,
+    "accuracy_wilson_high": 0.8827862135542308,
+    "confusion_matrix": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        5,
+        0
+      ],
+      [
+        1,
+        0,
+        4
+      ]
+    ],
+    "per_class": [
+      {
+        "label": 0,
+        "precision": 0.5,
+        "recall": 0.25,
+        "f1": 0.3333333333333333,
+        "support": 4
+      },
+      {
+        "label": 1,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "support": 5
+      },
+      {
+        "label": 2,
+        "precision": 0.6666666666666666,
+        "recall": 0.8,
+        "f1": 0.7272727272727273,
+        "support": 5
+      }
+    ]
+  },
+  "neural_mri": {
+    "n": 14,
+    "accuracy": 0.7142857142857143,
+    "balanced_accuracy": 0.6666666666666666,
+    "macro_precision": 0.4761904761904762,
+    "macro_recall": 0.6666666666666666,
+    "macro_f1": 0.5555555555555556,
+    "macro_ovr_auc": 0.7277777777777779,
+    "log_loss": 0.6705905390596941,
+    "accuracy_wilson_low": 0.4535091567010681,
+    "accuracy_wilson_high": 0.8827862135542308,
+    "confusion_matrix": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        5
+      ]
+    ],
+    "per_class": [
+      {
+        "label": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+      },
+      {
+        "label": 1,
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1": 0.8333333333333334,
+        "support": 5
+      },
+      {
+        "label": 2,
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1": 0.8333333333333334,
+        "support": 5
+      }
+    ]
+  },
+  "neural_text": {
+    "n": 14,
+    "accuracy": 0.6428571428571429,
+    "balanced_accuracy": 0.6333333333333334,
+    "macro_precision": 0.65,
+    "macro_recall": 0.6333333333333334,
+    "macro_f1": 0.6370370370370371,
+    "macro_ovr_auc": 0.8564814814814815,
+    "log_loss": 0.7575290005724382,
+    "accuracy_wilson_low": 0.38764423103907397,
+    "accuracy_wilson_high": 0.8365526824644587,
+    "confusion_matrix": [
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        4
+      ]
+    ],
+    "per_class": [
+      {
+        "label": 0,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444444,
+        "support": 4
+      },
+      {
+        "label": 1,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666666,
+        "support": 5
+      },
+      {
+        "label": 2,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "support": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "macro_f1_difference": {
+    "low": -0.2571957671957672,
+    "high": 0.13638468013468008,
+    "replicates": 2000
+  },
+  "fusion": "neural_fusion",
+  "baseline": "logistic_text",
+  "method": "Paired stratified patient bootstrap; conditional on one fitted split; small samples may produce degenerate intervals."
+}

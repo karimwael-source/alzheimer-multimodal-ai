@@ -1,0 +1,2165 @@
+{
+  "author": {
+    "name": "Ahmed Barakat",
+    "student_id": "202200168"
+  },
+  "status": "ACTUAL_MEASURED_RESULTS",
+  "authors": [
+    {
+      "name": "Ahmed Barakat",
+      "student_id": "202200168"
+    },
+    {
+      "name": "Karim Wael",
+      "student_id": "202202212"
+    }
+  ],
+  "data": {
+    "status": "REAL_DATA_EXTRACTED",
+    "scope": "MRI plus genuine recorded clinical and cognitive assessment fields",
+    "patients": 72,
+    "class_counts": {
+      "CN": 24,
+      "MCI": 24,
+      "AD": 24
+    },
+    "split_counts": {
+      "train": 44,
+      "validation": 14,
+      "test": 14
+    },
+    "feature_shape": [
+      72,
+      2560
+    ],
+    "cnn": "ResNet18 IMAGENET1K_V1 frozen; 512 per slice; mean and standard deviation",
+    "vit": "ViT B16 IMAGENET1K_V1 frozen; 768 per slice; mean and standard deviation",
+    "preprocessing": "Finite grayscale MRI; 1st/99th percentile normalization per slice; up to12 central uniformly spaced slices; RGB channel replication; torchvision weight transforms.",
+    "limitations": [
+      "ImageNet encoders are not MRI-specialized.",
+      "No common skull stripping, spatial registration or scanner harmonization.",
+      "Clinical scores can overlap diagnostic criteria.",
+      "Multi-cohort exploratory demonstration: AD only OASIS1, MCI only MiND, CN in both. Cohort and diagnosis remain confounded.",
+      "MMSE versus MoCA instrument identity can reveal cohort; scores are not equivalent.",
+      "MiND baseline clinical-to-MRI time interval is not reported."
+    ],
+    "manifest_sha256": "0a5362b387a63d02daaa706488ece91406b0c35e0b48f1134e1e444344444dfa",
+    "input_source_provenance": [
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb100",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb100/ses-placebo/anat/sub-mindb100_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb100",
+        "clinical_patient_id": "MiND_sub-mindb100",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "b7a90bc94d8907340bfed044ee30e95db0dd9469abaebdf30735c2571f2fec5f"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb105",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb105/ses-placebo/anat/sub-mindb105_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb105",
+        "clinical_patient_id": "MiND_sub-mindb105",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "36f2751ac28774356269140bbf3411145cde841d3af5b890ff198c2a6cee9184"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb107",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb107/ses-placebo/anat/sub-mindb107_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb107",
+        "clinical_patient_id": "MiND_sub-mindb107",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "17fd6baf09ce75675a9f93f7ec6a0a15f65282a84c74f4568a79fc49707a2177"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb109",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb109/ses-placebo/anat/sub-mindb109_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb109",
+        "clinical_patient_id": "MiND_sub-mindb109",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "f07e5a1dbb1be124c5d09f7fa71574143d2ea0bd73706a1d24d8f671637c3242"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb116",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb116/ses-placebo/anat/sub-mindb116_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb116",
+        "clinical_patient_id": "MiND_sub-mindb116",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "0d45b4b5862b3b6ec2905d2ef5a642dd61d6a45d7e4cadbc27abaa9cdced6945"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb118",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb118/ses-placebo/anat/sub-mindb118_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb118",
+        "clinical_patient_id": "MiND_sub-mindb118",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "44fd98ae312b413cc070c80bbd83e303ac8b45dcc3848faf24899149149f6b65"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb123",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb123/ses-placebo/anat/sub-mindb123_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb123",
+        "clinical_patient_id": "MiND_sub-mindb123",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "3413ec89c8317836ca892e64681aef9190b4ec4475873afabbff5440af89bf2e"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb127",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb127/ses-placebo/anat/sub-mindb127_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb127",
+        "clinical_patient_id": "MiND_sub-mindb127",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "41f6ac08ba3b8d84127851c47964c02b45f79904361b345444889b0972f56949"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb129",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb129/ses-placebo/anat/sub-mindb129_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb129",
+        "clinical_patient_id": "MiND_sub-mindb129",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "4d9ef759c5ed3adda63574fa9ac08a7659a1c9650be71ddf87526721e971b82a"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb132",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb132/ses-placebo/anat/sub-mindb132_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb132",
+        "clinical_patient_id": "MiND_sub-mindb132",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "2a18b595f919d9946685a008b72c5d14d0506c121d9de828ccdd68cba61fe7da"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb133",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb133/ses-placebo/anat/sub-mindb133_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb133",
+        "clinical_patient_id": "MiND_sub-mindb133",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "c79a21721d3e6a6766c187bf2529837cd4d764bd8c93718a167f4bf318196f20"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb139",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb139/ses-placebo/anat/sub-mindb139_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb139",
+        "clinical_patient_id": "MiND_sub-mindb139",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "9e452e05a54556be6a42a4152c328a07729fb8bc0b631db914854ad034687162"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb142",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb142/ses-placebo/anat/sub-mindb142_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb142",
+        "clinical_patient_id": "MiND_sub-mindb142",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "598c303c4dcd790a3144bf6b2801612d82ff9db5ce49dd86de39a2d77a323901"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb158",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb158/ses-placebo/anat/sub-mindb158_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb158",
+        "clinical_patient_id": "MiND_sub-mindb158",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "f29cd269c4504414935940877fd1eab2b02d38995233d93a2a852246079cb5fe"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb220",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb220/ses-placebo/anat/sub-mindb220_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb220",
+        "clinical_patient_id": "MiND_sub-mindb220",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "9bc8e6d7badff928c71e58d6638ada45f9fbca77d443658a6519535e44db8d1c"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb251",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb251/ses-placebo/anat/sub-mindb251_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb251",
+        "clinical_patient_id": "MiND_sub-mindb251",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "c3d90bd8b0d57783dbc54eb7b0a32b562db4fe30b7db1304bb4cf66244997c8f"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb275",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb275/ses-placebo/anat/sub-mindb275_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb275",
+        "clinical_patient_id": "MiND_sub-mindb275",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "f5ee5e8cd4be34d49cd1630c57d992e8888eb0756b7d56c14c4c5f4cd1e40fa9"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindb278",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindb278/ses-placebo/anat/sub-mindb278_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindb278",
+        "clinical_patient_id": "MiND_sub-mindb278",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "dc464554b5a203d44e24b9875d78a0bff8969e30eb7314597b74acf1c0d62eb6"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm310",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm310/ses-placebo/anat/sub-mindm310_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm310",
+        "clinical_patient_id": "MiND_sub-mindm310",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "a46cddb824249e1bb319a401480efd31e7e59cc699654edf31e2d5efbe83358c"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm324",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm324/ses-placebo/anat/sub-mindm324_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm324",
+        "clinical_patient_id": "MiND_sub-mindm324",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "b68353885ef4b0a30cea3d4fc56b2bbb316230fae8de6562fa97e8a7fce2f49e"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm351",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm351/ses-placebo/anat/sub-mindm351_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm351",
+        "clinical_patient_id": "MiND_sub-mindm351",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "a23e82dc85c54aa64252ef64d0c3c28593b54c7792c046c1069e0d9156ad52e1"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm355",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm355/ses-placebo/anat/sub-mindm355_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm355",
+        "clinical_patient_id": "MiND_sub-mindm355",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "b9fbd97dcfd72da3c9f4b3ca55df427bd91274a1ec296090d73e840dbfd887a1"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm363",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm363/ses-placebo/anat/sub-mindm363_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm363",
+        "clinical_patient_id": "MiND_sub-mindm363",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "246df7130865595317d02732699294b95a2b50cefe0138d4102b6de8005c4b2a"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm366",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm366/ses-placebo/anat/sub-mindm366_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm366",
+        "clinical_patient_id": "MiND_sub-mindm366",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "1cdb6026c5b3b27481c346bf9a49b8aaea1c8b526ed212fcc289f39353984e33"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm368",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm368/ses-placebo/anat/sub-mindm368_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm368",
+        "clinical_patient_id": "MiND_sub-mindm368",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "4634cf7069c91e6de79e4bc55f4b3c44a4617484128e6f1bfe496b0dfdbb543e"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm372",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm372/ses-placebo/anat/sub-mindm372_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm372",
+        "clinical_patient_id": "MiND_sub-mindm372",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "8deadd2bd8fa93eb232ef379d76ec7958c551e38060445a3508f81ff348084f4"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm373",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm373/ses-placebo/anat/sub-mindm373_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm373",
+        "clinical_patient_id": "MiND_sub-mindm373",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "753d8732e2761d6eefeaab074125de33e2d0b77ebf68fab6a7de3e9a6bf7b60c"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm378",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm378/ses-placebo/anat/sub-mindm378_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm378",
+        "clinical_patient_id": "MiND_sub-mindm378",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "e83071c208ce31bc4ebdeda58022bf67e7df8cdfc00933db1385bb57a5dc50f7"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm381",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm381/ses-placebo/anat/sub-mindm381_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm381",
+        "clinical_patient_id": "MiND_sub-mindm381",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "7ffa14031f395dde142d9e2f83244e721cfeda26f61050f6338ae8ae62c108eb"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm382",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm382/ses-placebo/anat/sub-mindm382_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm382",
+        "clinical_patient_id": "MiND_sub-mindm382",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "a4274739749db9f31a49a6ccf124ddf8022552d3cb40d0cc5c431db6be14eafc"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm383",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm383/ses-placebo/anat/sub-mindm383_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm383",
+        "clinical_patient_id": "MiND_sub-mindm383",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "4fe5586cae1afd3792838d1dbe0e614dbfe5cd6f2cbffe9023780274d6df5e8e"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm387",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm387/ses-placebo/anat/sub-mindm387_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm387",
+        "clinical_patient_id": "MiND_sub-mindm387",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "4e6e12377a853bd6cef0b4cdb41c254dbf82061dc70c3981694e8920150155a7"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm389",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm389/ses-placebo/anat/sub-mindm389_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm389",
+        "clinical_patient_id": "MiND_sub-mindm389",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "8943b7cde5d9e2d26edf78fe9fe3531cd50045c85bb17c3d95a472973bc7886b"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm394",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm394/ses-placebo/anat/sub-mindm394_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm394",
+        "clinical_patient_id": "MiND_sub-mindm394",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "c3745e0b4c5485fd9a88e3900588a44945cb19f9a3e681c4301fd22b2f9165d5"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm396",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm396/ses-placebo/anat/sub-mindm396_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm396",
+        "clinical_patient_id": "MiND_sub-mindm396",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "30dd5eb6831c8fc6e7e71959596ceedd1a773df8cb43988ab858cb81103d583e"
+      },
+      {
+        "dataset_url": "https://openneuro.org/datasets/ds007857/versions/1.0.3",
+        "original_patient_id": "sub-mindm401",
+        "original_mri_url": "https://s3.amazonaws.com/openneuro.org/ds007857/sub-mindm401/ses-placebo/anat/sub-mindm401_ses-placebo_T1w.nii.gz",
+        "clinical_source": "metadata/mind_participants.tsv",
+        "cognitive_instrument": "MoCA",
+        "cohort": "MiND",
+        "license": "CC0",
+        "diagnosis_evidence": "participants.json group: cognitive status diagnostic group from neuropsychological evaluation",
+        "pairing_evidence": "Same participantID; one ses-placebo structural MRI plus recorded baseline MoCA. Exact assessment-to-MRI interval is not supplied by source.",
+        "temporal_pairing_limitation": "Baseline participant-level association; exact assessment date unavailable, not claimed same-day",
+        "mri_patient_id": "MiND_sub-mindm401",
+        "clinical_patient_id": "MiND_sub-mindm401",
+        "mri_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "clinical_visit_id": "baseline_participant_record_with_ses-placebo_MRI",
+        "source_mri_sha256": "5903cec98270388d9bb29ea789c8acd8663593a68bbe127b3867b11e7f920017"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0001_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0001",
+        "clinical_patient_id": "OASIS1_OAS1_0001",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "621279777f3712f67896889be37dd225c86aaab57887d8ca2c9ffcdafa78972a",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0003_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0003",
+        "clinical_patient_id": "OASIS1_OAS1_0003",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "0fb5c9abbfb8814a30ad548b789a4059ea3c1bb49453fb2a5c412283e3dfd00f",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0010_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0010",
+        "clinical_patient_id": "OASIS1_OAS1_0010",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "fbf224b6ace81c4e16d09fc4c05eece7fde81cb0d13558c9f740a0140908ee65",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0013_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0013",
+        "clinical_patient_id": "OASIS1_OAS1_0013",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "14301d08b9c68ec8c9b1583dc7034acc5a86ce13cc4a77528d7dee0555a63c01",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0015_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0015",
+        "clinical_patient_id": "OASIS1_OAS1_0015",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "5717379b1dc56b4869d4e7d9cb22a5ef1ea2abe76a531148bd8e45699df6ac45",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0016_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0016",
+        "clinical_patient_id": "OASIS1_OAS1_0016",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "4d4ad7cf20a4705fa724c86858135efe1537454d25006ef7e39e77eb1d1430de",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0019_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0019",
+        "clinical_patient_id": "OASIS1_OAS1_0019",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "c00ab787bb97d049afeb7ca66761761709113d36922848dc27c699eaf3cc9b83",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0021_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0021",
+        "clinical_patient_id": "OASIS1_OAS1_0021",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "b5eca124d851dd95cc8da7d595ae956f5162e2bae6f524a05a70d2ab039212e0",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0022_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0022",
+        "clinical_patient_id": "OASIS1_OAS1_0022",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "0980130f1265f881a1d07f024e637dedb8116dfe5e492a9cacdab46bad2112d5",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0023_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0023",
+        "clinical_patient_id": "OASIS1_OAS1_0023",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "2a7f1f9a9841f61472314907f4fdd26ab28bef19973366a885d06bdf459814f3",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0028_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0028",
+        "clinical_patient_id": "OASIS1_OAS1_0028",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "07f83d2f93124abfde37bb50b6fa8bbafe1ebfa9b7abee586d7dfb456dd8f585",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0030_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0030",
+        "clinical_patient_id": "OASIS1_OAS1_0030",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "886a9a2b8145a32a80fbe616597a062e1fbc4e5d6ebe5a85681ebe0444bf1653",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0031_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0031",
+        "clinical_patient_id": "OASIS1_OAS1_0031",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "10aaaf64ac16042c74ef78c89be25e5eae4146f5aea0e0c5603bd54dd52650f1",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0032_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0032",
+        "clinical_patient_id": "OASIS1_OAS1_0032",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "3a2f0b6e01700fb28f50230bfe830d9756998fb4a3c57fb29ce9336da8a76385",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0033_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0033",
+        "clinical_patient_id": "OASIS1_OAS1_0033",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "54dfa9e281127eae18994c394cbbe7a3140027dc56a2e3488d537ee6f4fbe3c1",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0035_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0035",
+        "clinical_patient_id": "OASIS1_OAS1_0035",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "ade668996bbfab34d086a14e3d927ebf96edcfedc92b96ea69710e8e97f3720b",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0039_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0039",
+        "clinical_patient_id": "OASIS1_OAS1_0039",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "1f737048f492bfdef64e0bed2e85952c9c1f2bb2a68be9bd54765a75b38b1800",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0041_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0041",
+        "clinical_patient_id": "OASIS1_OAS1_0041",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "4d529348b4cb22599689e655f72ace713743767ee5cd502937677f3bc2c49bf2",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0042_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0042",
+        "clinical_patient_id": "OASIS1_OAS1_0042",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "f542259ed6cd94bd56f537dd6ff6907d6f62c0b3dd3b8631fca48ffa128c938a",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0046_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0046",
+        "clinical_patient_id": "OASIS1_OAS1_0046",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "12c93552a15d897cdce9015d005aa079dc0f15d5f811ef7271146f376756be78",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0052_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0052",
+        "clinical_patient_id": "OASIS1_OAS1_0052",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "0bb4a2d14fc0b9abeec96a261d7ad8b32a4fd6825cc56ac11bd98306de186844",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0053_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0053",
+        "clinical_patient_id": "OASIS1_OAS1_0053",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "d4192397fe9c4c727db3cc68c0d4f3a3b7deb31754460286b4253129691d41f0",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0056_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0056",
+        "clinical_patient_id": "OASIS1_OAS1_0056",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "be99c1fd7e5ed92b370601d6e1ec453a0661314e915afa95c4b146ff658b4a06",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0060_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0060",
+        "clinical_patient_id": "OASIS1_OAS1_0060",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "2dc4a16ac3b3738b3b94c0de096ac39afb33ee5fc12ce7e9b663f31bbc2200db",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0062_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0062",
+        "clinical_patient_id": "OASIS1_OAS1_0062",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "4a8f2c67d773c29d54f3af5f3fc62db069eccd633e2be73f394ae23ac59637f9",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0064_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0064",
+        "clinical_patient_id": "OASIS1_OAS1_0064",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "34414a87d9ffc688c53f16974e2d25f1d0d359da6c436da06e7444959754b94b",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0065_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0065",
+        "clinical_patient_id": "OASIS1_OAS1_0065",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "8dce10901d68a4e1d7e4329734ad680e43a038b96843a85f1013ea1b65460f9b",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0066_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0066",
+        "clinical_patient_id": "OASIS1_OAS1_0066",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "5a45852ca76f3e3183549973352e35519ccb2e4a6d1a3098f5b5657a8cc97eec",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0067_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0067",
+        "clinical_patient_id": "OASIS1_OAS1_0067",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "d33dc8479a4095ef27d1b6f666913f68893d4b32214c6e856b3e74caa8932996",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0068_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0068",
+        "clinical_patient_id": "OASIS1_OAS1_0068",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "98c3a3e9e7dba572be1d7a49bd1bbfa771325b487595a2894725dd1862c399a9",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0070_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0070",
+        "clinical_patient_id": "OASIS1_OAS1_0070",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "3163784fcdd57bf39773d27f048b5691500f2e77f12cfc4947655b03c744a5f9",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0073_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0073",
+        "clinical_patient_id": "OASIS1_OAS1_0073",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "dcdc9a8fe8e2fef000b6c6f55634eeb5b72d0249af1ea5483017ffd7012a6a5f",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0082_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0082",
+        "clinical_patient_id": "OASIS1_OAS1_0082",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "6fae5bcee69a18284abb9c0da12a61bea8821b33bc555769210acaad935c3ce8",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0084_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0084",
+        "clinical_patient_id": "OASIS1_OAS1_0084",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "755c2005feaf9e3238cb03344181aa2e31b5c76187872bd12cd40753a59066b8",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0094_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0094",
+        "clinical_patient_id": "OASIS1_OAS1_0094",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "ef57ac4d36343a60abb03711feec1076050495cea4eddc942b2c654ff3327811",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      },
+      {
+        "dataset_url": "https://sites.wustl.edu/oasisbrains/home/oasis-1/",
+        "original_mri_url": "https://download.nrg.wustl.edu/data/",
+        "original_session_id": "OAS1_0098_MR1",
+        "clinical_source": "metadata/oasis_cross-sectional.csv",
+        "clinical_source_note": "Original table mirrored because source website unavailable; original study factsheet independently verified",
+        "diagnosis_evidence": "Original OASIS1 factsheet: all participants with CDR>0 diagnosed probableAD; CDR0 nondemented. CDR excluded as input.",
+        "pairing_evidence": "Original clinical table ID equals original MRI session directory ID",
+        "mri_patient_id": "OASIS1_OAS1_0098",
+        "clinical_patient_id": "OASIS1_OAS1_0098",
+        "mri_visit_id": "MR1",
+        "clinical_visit_id": "MR1",
+        "cognitive_instrument": "MMSE",
+        "cohort": "OASIS1",
+        "source_mri_sha256": "162f0ce61ce4a86a32d76f85b91d82972d14dce635f073ed95701e350676d3fc",
+        "license": "OASIS1 noncommercial academic research; original factsheet permits distribution of anonymized data; cite Marcus etal2007"
+      }
+    ],
+    "device": "cpu",
+    "seconds": 441.4846019744873,
+    "versions": {
+      "torch": "2.14.1+cpu",
+      "torchvision": "0.29.1+cpu",
+      "numpy": "2.4.6"
+    }
+  },
+  "config": {
+    "author": "Ahmed Barakat",
+    "student_id": "202200168",
+    "classes": [
+      "CN",
+      "MCI",
+      "AD"
+    ],
+    "seed": 42,
+    "split_seed": 42,
+    "authors": [
+      {
+        "name": "Ahmed Barakat",
+        "student_id": "202200168"
+      },
+      {
+        "name": "Karim Wael",
+        "student_id": "202202212"
+      }
+    ],
+    "task": "Original CN/MCI/AD patient diagnosis classification using MRI and real clinical/cognitive assessment text",
+    "python": "3.13.18",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1",
+    "feature_dimensions": [
+      8,
+      129
+    ],
+    "raw_mri_dimensions": 2560,
+    "pca": "Training-only standardized PCA up to8components, then training-only component scaling",
+    "learning_rate": 0.001,
+    "weight_decay": 0.05,
+    "dropout": 0.4,
+    "max_epochs": 300,
+    "patience": 40,
+    "batch_size": 16,
+    "projector_width": 32,
+    "head_width": 16,
+    "cnn_frozen": true,
+    "vit_frozen": true,
+    "stopping": "Minimum validation cross-entropy",
+    "selection": "Validation macroF1 then validation logloss, never test",
+    "clinical_text_origin": "Deterministic rendering of actual structured records, not clinician narrative",
+    "clinical_score_overlap": "Cognitive scores can overlap diagnosis criteria; sensitivity analysis excludes them where other records exist"
+  },
+  "selection": {
+    "models": {
+      "logistic_mri": {
+        "validation_macro_f1": 0.5982683982683983,
+        "validation_log_loss": 0.6162329378953934,
+        "validation_accuracy": 0.6428571428571429
+      },
+      "logistic_text": {
+        "validation_macro_f1": 0.6919191919191919,
+        "validation_log_loss": 0.7397843868380303,
+        "validation_accuracy": 0.7142857142857143
+      },
+      "logistic_fusion": {
+        "validation_macro_f1": 0.7601731601731602,
+        "validation_log_loss": 0.5716988360328986,
+        "validation_accuracy": 0.7857142857142857
+      },
+      "neural_mri": {
+        "validation_macro_f1": 0.6565656565656566,
+        "validation_log_loss": 0.5583524128406957,
+        "validation_accuracy": 0.7142857142857143,
+        "best_epoch": 153,
+        "parameters": 931
+      },
+      "neural_text": {
+        "validation_macro_f1": 0.6178451178451178,
+        "validation_log_loss": 0.7782255531593062,
+        "validation_accuracy": 0.6428571428571429,
+        "best_epoch": 30,
+        "parameters": 4803
+      },
+      "neural_fusion": {
+        "validation_macro_f1": 0.6919191919191919,
+        "validation_log_loss": 0.6845904510877384,
+        "validation_accuracy": 0.7142857142857143,
+        "best_epoch": 38,
+        "parameters": 5667
+      }
+    },
+    "best_unimodal": "logistic_text",
+    "selected_model": "logistic_fusion",
+    "fusion_model": "neural_fusion",
+    "seconds": 7.376927137374878
+  },
+  "metrics": {
+    "logistic_fusion": {
+      "n": 14,
+      "accuracy": 0.5714285714285714,
+      "balanced_accuracy": 0.5666666666666668,
+      "macro_precision": 0.611111111111111,
+      "macro_recall": 0.5666666666666668,
+      "macro_f1": 0.5777777777777778,
+      "macro_ovr_auc": 0.8629629629629628,
+      "log_loss": 0.630764144211394,
+      "accuracy_wilson_low": 0.3259064457965074,
+      "accuracy_wilson_high": 0.7861920109552588,
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          3
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "f1": 0.4,
+          "support": 4
+        },
+        {
+          "label": 1,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666,
+          "support": 5
+        },
+        {
+          "label": 2,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666,
+          "support": 5
+        }
+      ]
+    },
+    "logistic_mri": {
+      "n": 14,
+      "accuracy": 0.6428571428571429,
+      "balanced_accuracy": 0.6166666666666667,
+      "macro_precision": 0.6,
+      "macro_recall": 0.6166666666666667,
+      "macro_f1": 0.6043290043290044,
+      "macro_ovr_auc": 0.799074074074074,
+      "log_loss": 0.6571119845515313,
+      "accuracy_wilson_low": 0.38764423103907397,
+      "accuracy_wilson_high": 0.8365526824644587,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 0.3333333333333333,
+          "recall": 0.25,
+          "f1": 0.2857142857142857,
+          "support": 4
+        },
+        {
+          "label": 1,
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "support": 5
+        },
+        {
+          "label": 2,
+          "precision": 0.6666666666666666,
+          "recall": 0.8,
+          "f1": 0.7272727272727273,
+          "support": 5
+        }
+      ]
+    },
+    "logistic_text": {
+      "n": 14,
+      "accuracy": 0.7142857142857143,
+      "balanced_accuracy": 0.7000000000000001,
+      "macro_precision": 0.7000000000000001,
+      "macro_recall": 0.7000000000000001,
+      "macro_f1": 0.7000000000000001,
+      "macro_ovr_auc": 0.8805555555555555,
+      "log_loss": 0.7513729952823891,
+      "accuracy_wilson_low": 0.4535091567010681,
+      "accuracy_wilson_high": 0.8827862135542308,
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 4
+        },
+        {
+          "label": 1,
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "support": 5
+        },
+        {
+          "label": 2,
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "support": 5
+        }
+      ]
+    },
+    "neural_fusion": {
+      "n": 14,
+      "accuracy": 0.7142857142857143,
+      "balanced_accuracy": 0.6833333333333332,
+      "macro_precision": 0.6666666666666666,
+      "macro_recall": 0.6833333333333332,
+      "macro_f1": 0.6565656565656566,
+      "macro_ovr_auc": 0.9120370370370371,
+      "log_loss": 0.5189287014903824,
+      "accuracy_wilson_low": 0.4535091567010681,
+      "accuracy_wilson_high": 0.8827862135542308,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 0.5,
+          "recall": 0.25,
+          "f1": 0.3333333333333333,
+          "support": 4
+        },
+        {
+          "label": 1,
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "support": 5
+        },
+        {
+          "label": 2,
+          "precision": 0.6666666666666666,
+          "recall": 0.8,
+          "f1": 0.7272727272727273,
+          "support": 5
+        }
+      ]
+    },
+    "neural_mri": {
+      "n": 14,
+      "accuracy": 0.7142857142857143,
+      "balanced_accuracy": 0.6666666666666666,
+      "macro_precision": 0.4761904761904762,
+      "macro_recall": 0.6666666666666666,
+      "macro_f1": 0.5555555555555556,
+      "macro_ovr_auc": 0.7277777777777779,
+      "log_loss": 0.6705905390596941,
+      "accuracy_wilson_low": 0.4535091567010681,
+      "accuracy_wilson_high": 0.8827862135542308,
+      "confusion_matrix": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        {
+          "label": 1,
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1": 0.8333333333333334,
+          "support": 5
+        },
+        {
+          "label": 2,
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1": 0.8333333333333334,
+          "support": 5
+        }
+      ]
+    },
+    "neural_text": {
+      "n": 14,
+      "accuracy": 0.6428571428571429,
+      "balanced_accuracy": 0.6333333333333334,
+      "macro_precision": 0.65,
+      "macro_recall": 0.6333333333333334,
+      "macro_f1": 0.6370370370370371,
+      "macro_ovr_auc": 0.8564814814814815,
+      "log_loss": 0.7575290005724382,
+      "accuracy_wilson_low": 0.38764423103907397,
+      "accuracy_wilson_high": 0.8365526824644587,
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 0.4,
+          "recall": 0.5,
+          "f1": 0.4444444444444444,
+          "support": 4
+        },
+        {
+          "label": 1,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666,
+          "support": 5
+        },
+        {
+          "label": 2,
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "support": 5
+        }
+      ]
+    }
+  },
+  "paired_comparison": {
+    "macro_f1_difference": {
+      "low": -0.2571957671957672,
+      "high": 0.13638468013468008,
+      "replicates": 2000
+    },
+    "fusion": "neural_fusion",
+    "baseline": "logistic_text",
+    "method": "Paired stratified patient bootstrap; conditional on one fitted split; small samples may produce degenerate intervals."
+  },
+  "seed_sensitivity": [
+    {
+      "seed": 42,
+      "accuracy": 0.7142857142857143,
+      "macro_f1": 0.6565656565656566
+    },
+    {
+      "seed": 43,
+      "accuracy": 0.6428571428571429,
+      "macro_f1": 0.6370370370370371
+    },
+    {
+      "seed": 44,
+      "accuracy": 0.7142857142857143,
+      "macro_f1": 0.7000000000000001
+    }
+  ],
+  "limitations": [
+    "EXPLORATORY MULTI-COHORT DEMONSTRATION: source is confounded with diagnosis; results do not establish clinical diagnostic generalization.",
+    "AD is only in OASIS1 and MCI only in MiND. MMSE versus MoCA identifies source; instruments were not equated or converted.",
+    "MiND clinical baseline date interval relative to structural MRI is unavailable.",
+    "Cognitive scores may overlap diagnostic criteria; this is contemporaneous classification, not prospective diagnosis.",
+    "Structured-record text is not a clinician narrative.",
+    "Patient-level split prevents slice leakage; cohort/site/scanner confounding may remain.",
+    "ImageNet-pretrained CNN/ViT are frozen and are not specialized MRI encoders.",
+    "One split and a small cohort limit generalizability; seed repetitions measure optimization sensitivity only.",
+    "No clinical deployment claim; no calibration or prospective external validation."
+  ],
+  "confounding_audit": {
+    "title": "Source/instrument-only diagnostic, not an Alzheimer disease model",
+    "method": "Training-only class frequencies conditional on source; Laplace smoothing+1. No MRI or cognitive score is used.",
+    "instrument_equivalence": "In this assembled dataset, MMSE identifies OASIS1 and MoCA identifies MiND; therefore instrument-only and cohort-only predictions coincide.",
+    "rules": {
+      "MiND": {
+        "training_class_counts": [
+          8,
+          14,
+          0
+        ],
+        "class_probability": [
+          0.36,
+          0.6,
+          0.04
+        ]
+      },
+      "OASIS1": {
+        "training_class_counts": [
+          8,
+          0,
+          14
+        ],
+        "class_probability": [
+          0.36,
+          0.04,
+          0.6
+        ]
+      }
+    },
+    "test_metrics": {
+      "n": 14,
+      "accuracy": 0.7142857142857143,
+      "balanced_accuracy": 0.6666666666666666,
+      "macro_precision": 0.4761904761904762,
+      "macro_recall": 0.6666666666666666,
+      "macro_f1": 0.5555555555555556,
+      "macro_ovr_auc": 0.7592592592592592,
+      "log_loss": 0.6567758019848451,
+      "accuracy_wilson_low": 0.4535091567010681,
+      "accuracy_wilson_high": 0.8827862135542308,
+      "confusion_matrix": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        {
+          "label": 1,
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1": 0.8333333333333334,
+          "support": 5
+        },
+        {
+          "label": 2,
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1": 0.8333333333333334,
+          "support": 5
+        }
+      ]
+    },
+    "cohort_class_split_counts": [
+      {
+        "cohort": "MiND",
+        "split": "train",
+        "counts": [
+          8,
+          14,
+          0
+        ]
+      },
+      {
+        "cohort": "MiND",
+        "split": "validation",
+        "counts": [
+          2,
+          5,
+          0
+        ]
+      },
+      {
+        "cohort": "MiND",
+        "split": "test",
+        "counts": [
+          2,
+          5,
+          0
+        ]
+      },
+      {
+        "cohort": "OASIS1",
+        "split": "train",
+        "counts": [
+          8,
+          0,
+          14
+        ]
+      },
+      {
+        "cohort": "OASIS1",
+        "split": "validation",
+        "counts": [
+          2,
+          0,
+          5
+        ]
+      },
+      {
+        "cohort": "OASIS1",
+        "split": "test",
+        "counts": [
+          2,
+          0,
+          5
+        ]
+      }
+    ],
+    "limitation": "AD exists only in OASIS1 and MCI only in MiND. Random patient splitting preserves this shortcut. It cannot establish cross-cohort clinical generalization.",
+    "subgroup_metrics": [
+      {
+        "model": "neural_text",
+        "cohort": "MiND",
+        "n": 7,
+        "available_labels": "CN/MCI",
+        "accuracy": 0.5714285714285714,
+        "macro_f1_over_present_labels": 0.5333333333333333,
+        "confusion_matrix": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "model": "neural_text",
+        "cohort": "OASIS1",
+        "n": 7,
+        "available_labels": "CN/AD",
+        "accuracy": 0.7142857142857143,
+        "macro_f1_over_present_labels": 0.65,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            4
+          ]
+        ]
+      },
+      {
+        "model": "logistic_fusion",
+        "cohort": "MiND",
+        "n": 7,
+        "available_labels": "CN/MCI",
+        "accuracy": 0.5714285714285714,
+        "macro_f1_over_present_labels": 0.5333333333333333,
+        "confusion_matrix": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "model": "logistic_fusion",
+        "cohort": "OASIS1",
+        "n": 7,
+        "available_labels": "CN/AD",
+        "accuracy": 0.5714285714285714,
+        "macro_f1_over_present_labels": 0.5333333333333333,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "model": "neural_mri",
+        "cohort": "MiND",
+        "n": 7,
+        "available_labels": "CN/MCI",
+        "accuracy": 0.7142857142857143,
+        "macro_f1_over_present_labels": 0.4166666666666667,
+        "confusion_matrix": [
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "model": "neural_mri",
+        "cohort": "OASIS1",
+        "n": 7,
+        "available_labels": "CN/AD",
+        "accuracy": 0.7142857142857143,
+        "macro_f1_over_present_labels": 0.4166666666666667,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            5
+          ]
+        ]
+      },
+      {
+        "model": "logistic_text",
+        "cohort": "MiND",
+        "n": 7,
+        "available_labels": "CN/MCI",
+        "accuracy": 0.7142857142857143,
+        "macro_f1_over_present_labels": 0.65,
+        "confusion_matrix": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "model": "logistic_text",
+        "cohort": "OASIS1",
+        "n": 7,
+        "available_labels": "CN/AD",
+        "accuracy": 0.7142857142857143,
+        "macro_f1_over_present_labels": 0.65,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            4
+          ]
+        ]
+      },
+      {
+        "model": "neural_fusion",
+        "cohort": "MiND",
+        "n": 7,
+        "available_labels": "CN/MCI",
+        "accuracy": 0.8571428571428571,
+        "macro_f1_over_present_labels": 0.7878787878787878,
+        "confusion_matrix": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "model": "neural_fusion",
+        "cohort": "OASIS1",
+        "n": 7,
+        "available_labels": "CN/AD",
+        "accuracy": 0.5714285714285714,
+        "macro_f1_over_present_labels": 0.36363636363636365,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            4
+          ]
+        ]
+      },
+      {
+        "model": "logistic_mri",
+        "cohort": "MiND",
+        "n": 7,
+        "available_labels": "CN/MCI",
+        "accuracy": 0.7142857142857143,
+        "macro_f1_over_present_labels": 0.65,
+        "confusion_matrix": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "model": "logistic_mri",
+        "cohort": "OASIS1",
+        "n": 7,
+        "available_labels": "CN/AD",
+        "accuracy": 0.5714285714285714,
+        "macro_f1_over_present_labels": 0.36363636363636365,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            4
+          ]
+        ]
+      }
+    ]
+  }
+}

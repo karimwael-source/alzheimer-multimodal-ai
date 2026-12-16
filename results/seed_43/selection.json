@@ -1,0 +1,15 @@
+{
+  "models": {
+    "neural_fusion": {
+      "validation_macro_f1": 0.6919191919191919,
+      "validation_log_loss": 0.6687138500103336,
+      "validation_accuracy": 0.7142857142857143,
+      "best_epoch": 39,
+      "parameters": 5667
+    }
+  },
+  "best_unimodal": null,
+  "selected_model": "neural_fusion",
+  "fusion_model": "neural_fusion",
+  "seconds": 2.4426751136779785
+}

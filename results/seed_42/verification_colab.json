@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "patients": 72,
+  "model_checks": 8,
+  "checkpoint_results": [
+    {
+      "seed": 42,
+      "model": "logistic_fusion",
+      "max_probability_difference": 1.1102230246251565e-16,
+      "metrics": {
+        "accuracy": 0.5714285714285714,
+        "macro_f1": 0.5777777777777778,
+        "macro_precision": 0.611111111111111,
+        "macro_recall": 0.5666666666666668,
+        "macro_ovr_auc": 0.8629629629629628
+      }
+    },
+    {
+      "seed": 42,
+      "model": "logistic_mri",
+      "max_probability_difference": 9.71445146547012e-17,
+      "metrics": {
+        "accuracy": 0.6428571428571429,
+        "macro_f1": 0.6043290043290044,
+        "macro_precision": 0.6,
+        "macro_recall": 0.6166666666666667,
+        "macro_ovr_auc": 0.799074074074074
+      }
+    },
+    {
+      "seed": 42,
+      "model": "logistic_text",
+      "max_probability_difference": 8.326672684688674e-17,
+      "metrics": {
+        "accuracy": 0.7142857142857143,
+        "macro_f1": 0.7000000000000001,
+        "macro_precision": 0.7000000000000001,
+        "macro_recall": 0.7000000000000001,
+        "macro_ovr_auc": 0.8805555555555555
+      }
+    },
+    {
+      "seed": 42,
+      "model": "neural_fusion",
+      "max_probability_difference": 2.9616546659561038e-08,
+      "metrics": {
+        "accuracy": 0.7142857142857143,
+        "macro_f1": 0.6565656565656566,
+        "macro_precision": 0.6666666666666666,
+        "macro_recall": 0.6833333333333332,
+        "macro_ovr_auc": 0.9120370370370371
+      }
+    },
+    {
+      "seed": 42,
+      "model": "neural_mri",
+      "max_probability_difference": 2.9576873727954478e-08,
+      "metrics": {
+        "accuracy": 0.7142857142857143,
+        "macro_f1": 0.5555555555555556,
+        "macro_precision": 0.4761904761904762,
+        "macro_recall": 0.6666666666666666,
+        "macro_ovr_auc": 0.7277777777777779
+      }
+    },
+    {
+      "seed": 42,
+      "model": "neural_text",
+      "max_probability_difference": 2.938003540453593e-08,
+      "metrics": {
+        "accuracy": 0.6428571428571429,
+        "macro_f1": 0.6370370370370371,
+        "macro_precision": 0.65,
+        "macro_recall": 0.6333333333333334,
+        "macro_ovr_auc": 0.8564814814814815
+      }
+    },
+    {
+      "seed": 43,
+      "model": "neural_fusion",
+      "max_probability_difference": 2.9367065446095353e-08,
+      "metrics": {
+        "accuracy": 0.6428571428571429,
+        "macro_f1": 0.6370370370370371,
+        "macro_precision": 0.65,
+        "macro_recall": 0.6333333333333334,
+        "macro_ovr_auc": 0.8564814814814815
+      }
+    },
+    {
+      "seed": 44,
+      "model": "neural_fusion",
+      "max_probability_difference": 2.952651978471721e-08,
+      "metrics": {
+        "accuracy": 0.7142857142857143,
+        "macro_f1": 0.7000000000000001,
+        "macro_precision": 0.7000000000000001,
+        "macro_recall": 0.7000000000000001,
+        "macro_ovr_auc": 0.8787037037037037
+      }
+    }
+  ],
+  "feature_cache_sha256": "617370691d5fd8e2fcde4a1643bc036d5c8594ae9b3a5a6a9916e4cc1accc072"
+}
