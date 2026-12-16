@@ -1,0 +1,8 @@
+{
+  "oasis_images": "https://download.nrg.wustl.edu/data/",
+  "clinical_csv_mirror": "https://huggingface.co/datasets/pzarzycki/mri-oasis-1-ixi-pre/resolve/main/oasis_preprocessed/oasis_cross-sectional.csv",
+  "oasis_primary_factsheet": "https://bpb-us-e2.wpmucdn.com/sites.wustl.edu/dist/6/4383/files/2024/03/oasis_cross-sectional_facts-bcc7a002dfb104f4.pdf",
+  "mind_images": "https://s3.amazonaws.com/openneuro.org/ds007857/",
+  "mind_metadata": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds007857/main/",
+  "note": "OASIS original website connection failed; clinical CSV mirror used. MRI downloaded from original WUSTL host."
+}

@@ -1,0 +1,9 @@
+{
+  "source": "https://www.kaggle.com/datasets/jboysen/mri-and-alzheimers",
+  "file": "oasis_cross-sectional.csv",
+  "exact_bytes_equal": true,
+  "parsed_table_equal": true,
+  "rows": 436,
+  "sha256_primary_mirror": "059f0c5ea237a20e1455c2a22decac1224f542bf108d7befd0e12a9b48abfe57",
+  "sha256_independent_mirror": "059f0c5ea237a20e1455c2a22decac1224f542bf108d7befd0e12a9b48abfe57"
+}

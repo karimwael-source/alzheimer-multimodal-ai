@@ -1,0 +1,272 @@
+[
+  {
+    "patient_id": "sub-mindb100",
+    "source_path": "sub-mindb100/ses-placebo/anat/sub-mindb100_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb100_ses-placebo_T1w.nii.gz",
+    "sha256": "b7a90bc94d8907340bfed044ee30e95db0dd9469abaebdf30735c2571f2fec5f"
+  },
+  {
+    "patient_id": "sub-mindb105",
+    "source_path": "sub-mindb105/ses-placebo/anat/sub-mindb105_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb105_ses-placebo_T1w.nii.gz",
+    "sha256": "36f2751ac28774356269140bbf3411145cde841d3af5b890ff198c2a6cee9184"
+  },
+  {
+    "patient_id": "sub-mindb107",
+    "source_path": "sub-mindb107/ses-placebo/anat/sub-mindb107_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb107_ses-placebo_T1w.nii.gz",
+    "sha256": "17fd6baf09ce75675a9f93f7ec6a0a15f65282a84c74f4568a79fc49707a2177"
+  },
+  {
+    "patient_id": "sub-mindb109",
+    "source_path": "sub-mindb109/ses-placebo/anat/sub-mindb109_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb109_ses-placebo_T1w.nii.gz",
+    "sha256": "f07e5a1dbb1be124c5d09f7fa71574143d2ea0bd73706a1d24d8f671637c3242"
+  },
+  {
+    "patient_id": "sub-mindb116",
+    "source_path": "sub-mindb116/ses-placebo/anat/sub-mindb116_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb116_ses-placebo_T1w.nii.gz",
+    "sha256": "0d45b4b5862b3b6ec2905d2ef5a642dd61d6a45d7e4cadbc27abaa9cdced6945"
+  },
+  {
+    "patient_id": "sub-mindb118",
+    "source_path": "sub-mindb118/ses-placebo/anat/sub-mindb118_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb118_ses-placebo_T1w.nii.gz",
+    "sha256": "44fd98ae312b413cc070c80bbd83e303ac8b45dcc3848faf24899149149f6b65"
+  },
+  {
+    "patient_id": "sub-mindb123",
+    "source_path": "sub-mindb123/ses-placebo/anat/sub-mindb123_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb123_ses-placebo_T1w.nii.gz",
+    "sha256": "3413ec89c8317836ca892e64681aef9190b4ec4475873afabbff5440af89bf2e"
+  },
+  {
+    "patient_id": "sub-mindb127",
+    "source_path": "sub-mindb127/ses-placebo/anat/sub-mindb127_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb127_ses-placebo_T1w.nii.gz",
+    "sha256": "41f6ac08ba3b8d84127851c47964c02b45f79904361b345444889b0972f56949"
+  },
+  {
+    "patient_id": "sub-mindb129",
+    "source_path": "sub-mindb129/ses-placebo/anat/sub-mindb129_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb129_ses-placebo_T1w.nii.gz",
+    "sha256": "4d9ef759c5ed3adda63574fa9ac08a7659a1c9650be71ddf87526721e971b82a"
+  },
+  {
+    "patient_id": "sub-mindb133",
+    "source_path": "sub-mindb133/ses-placebo/anat/sub-mindb133_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb133_ses-placebo_T1w.nii.gz",
+    "sha256": "c79a21721d3e6a6766c187bf2529837cd4d764bd8c93718a167f4bf318196f20"
+  },
+  {
+    "patient_id": "sub-mindb139",
+    "source_path": "sub-mindb139/ses-placebo/anat/sub-mindb139_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb139_ses-placebo_T1w.nii.gz",
+    "sha256": "9e452e05a54556be6a42a4152c328a07729fb8bc0b631db914854ad034687162"
+  },
+  {
+    "patient_id": "sub-mindb142",
+    "source_path": "sub-mindb142/ses-placebo/anat/sub-mindb142_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb142_ses-placebo_T1w.nii.gz",
+    "sha256": "598c303c4dcd790a3144bf6b2801612d82ff9db5ce49dd86de39a2d77a323901"
+  },
+  {
+    "patient_id": "sub-mindb144",
+    "source_path": "sub-mindb144/ses-placebo/anat/sub-mindb144_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb144_ses-placebo_T1w.nii.gz",
+    "sha256": "64ee62dcecf3178ea8f2d490e057e7a6e1f7a50ef1a0d450bfc487a8275c46c1"
+  },
+  {
+    "patient_id": "sub-mindb151",
+    "source_path": "sub-mindb151/ses-placebo/anat/sub-mindb151_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb151_ses-placebo_T1w.nii.gz",
+    "sha256": "d4433dd092b8de1a984d3d68f5d17006b81edc15d15ba0871c68fde59718ed68"
+  },
+  {
+    "patient_id": "sub-mindb157",
+    "source_path": "sub-mindb157/ses-placebo/anat/sub-mindb157_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb157_ses-placebo_T1w.nii.gz",
+    "sha256": "a9f40982f62649bc83f52f798356ca9be42db7976db2ea049440e878f889e67c"
+  },
+  {
+    "patient_id": "sub-mindb132",
+    "source_path": "sub-mindb132/ses-placebo/anat/sub-mindb132_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb132_ses-placebo_T1w.nii.gz",
+    "sha256": "2a18b595f919d9946685a008b72c5d14d0506c121d9de828ccdd68cba61fe7da"
+  },
+  {
+    "patient_id": "sub-mindb158",
+    "source_path": "sub-mindb158/ses-placebo/anat/sub-mindb158_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb158_ses-placebo_T1w.nii.gz",
+    "sha256": "f29cd269c4504414935940877fd1eab2b02d38995233d93a2a852246079cb5fe"
+  },
+  {
+    "patient_id": "sub-mindb220",
+    "source_path": "sub-mindb220/ses-placebo/anat/sub-mindb220_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb220_ses-placebo_T1w.nii.gz",
+    "sha256": "9bc8e6d7badff928c71e58d6638ada45f9fbca77d443658a6519535e44db8d1c"
+  },
+  {
+    "patient_id": "sub-mindb251",
+    "source_path": "sub-mindb251/ses-placebo/anat/sub-mindb251_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb251_ses-placebo_T1w.nii.gz",
+    "sha256": "c3d90bd8b0d57783dbc54eb7b0a32b562db4fe30b7db1304bb4cf66244997c8f"
+  },
+  {
+    "patient_id": "sub-mindb275",
+    "source_path": "sub-mindb275/ses-placebo/anat/sub-mindb275_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb275_ses-placebo_T1w.nii.gz",
+    "sha256": "f5ee5e8cd4be34d49cd1630c57d992e8888eb0756b7d56c14c4c5f4cd1e40fa9"
+  },
+  {
+    "patient_id": "sub-mindb278",
+    "source_path": "sub-mindb278/ses-placebo/anat/sub-mindb278_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindb278_ses-placebo_T1w.nii.gz",
+    "sha256": "dc464554b5a203d44e24b9875d78a0bff8969e30eb7314597b74acf1c0d62eb6"
+  },
+  {
+    "patient_id": "sub-mindm310",
+    "source_path": "sub-mindm310/ses-placebo/anat/sub-mindm310_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm310_ses-placebo_T1w.nii.gz",
+    "sha256": "a46cddb824249e1bb319a401480efd31e7e59cc699654edf31e2d5efbe83358c"
+  },
+  {
+    "patient_id": "sub-mindm324",
+    "source_path": "sub-mindm324/ses-placebo/anat/sub-mindm324_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm324_ses-placebo_T1w.nii.gz",
+    "sha256": "b68353885ef4b0a30cea3d4fc56b2bbb316230fae8de6562fa97e8a7fce2f49e"
+  },
+  {
+    "patient_id": "sub-mindm351",
+    "source_path": "sub-mindm351/ses-placebo/anat/sub-mindm351_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm351_ses-placebo_T1w.nii.gz",
+    "sha256": "a23e82dc85c54aa64252ef64d0c3c28593b54c7792c046c1069e0d9156ad52e1"
+  },
+  {
+    "patient_id": "sub-mindm355",
+    "source_path": "sub-mindm355/ses-placebo/anat/sub-mindm355_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm355_ses-placebo_T1w.nii.gz",
+    "sha256": "b9fbd97dcfd72da3c9f4b3ca55df427bd91274a1ec296090d73e840dbfd887a1"
+  },
+  {
+    "patient_id": "sub-mindm363",
+    "source_path": "sub-mindm363/ses-placebo/anat/sub-mindm363_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm363_ses-placebo_T1w.nii.gz",
+    "sha256": "246df7130865595317d02732699294b95a2b50cefe0138d4102b6de8005c4b2a"
+  },
+  {
+    "patient_id": "sub-mindm366",
+    "source_path": "sub-mindm366/ses-placebo/anat/sub-mindm366_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm366_ses-placebo_T1w.nii.gz",
+    "sha256": "1cdb6026c5b3b27481c346bf9a49b8aaea1c8b526ed212fcc289f39353984e33"
+  },
+  {
+    "patient_id": "sub-mindm368",
+    "source_path": "sub-mindm368/ses-placebo/anat/sub-mindm368_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm368_ses-placebo_T1w.nii.gz",
+    "sha256": "4634cf7069c91e6de79e4bc55f4b3c44a4617484128e6f1bfe496b0dfdbb543e"
+  },
+  {
+    "patient_id": "sub-mindm372",
+    "source_path": "sub-mindm372/ses-placebo/anat/sub-mindm372_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm372_ses-placebo_T1w.nii.gz",
+    "sha256": "8deadd2bd8fa93eb232ef379d76ec7958c551e38060445a3508f81ff348084f4"
+  },
+  {
+    "patient_id": "sub-mindm373",
+    "source_path": "sub-mindm373/ses-placebo/anat/sub-mindm373_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm373_ses-placebo_T1w.nii.gz",
+    "sha256": "753d8732e2761d6eefeaab074125de33e2d0b77ebf68fab6a7de3e9a6bf7b60c"
+  },
+  {
+    "patient_id": "sub-mindm378",
+    "source_path": "sub-mindm378/ses-placebo/anat/sub-mindm378_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm378_ses-placebo_T1w.nii.gz",
+    "sha256": "e83071c208ce31bc4ebdeda58022bf67e7df8cdfc00933db1385bb57a5dc50f7"
+  },
+  {
+    "patient_id": "sub-mindm381",
+    "source_path": "sub-mindm381/ses-placebo/anat/sub-mindm381_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm381_ses-placebo_T1w.nii.gz",
+    "sha256": "7ffa14031f395dde142d9e2f83244e721cfeda26f61050f6338ae8ae62c108eb"
+  },
+  {
+    "patient_id": "sub-mindm382",
+    "source_path": "sub-mindm382/ses-placebo/anat/sub-mindm382_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm382_ses-placebo_T1w.nii.gz",
+    "sha256": "a4274739749db9f31a49a6ccf124ddf8022552d3cb40d0cc5c431db6be14eafc"
+  },
+  {
+    "patient_id": "sub-mindm383",
+    "source_path": "sub-mindm383/ses-placebo/anat/sub-mindm383_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm383_ses-placebo_T1w.nii.gz",
+    "sha256": "4fe5586cae1afd3792838d1dbe0e614dbfe5cd6f2cbffe9023780274d6df5e8e"
+  },
+  {
+    "patient_id": "sub-mindm387",
+    "source_path": "sub-mindm387/ses-placebo/anat/sub-mindm387_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm387_ses-placebo_T1w.nii.gz",
+    "sha256": "4e6e12377a853bd6cef0b4cdb41c254dbf82061dc70c3981694e8920150155a7"
+  },
+  {
+    "patient_id": "sub-mindm389",
+    "source_path": "sub-mindm389/ses-placebo/anat/sub-mindm389_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm389_ses-placebo_T1w.nii.gz",
+    "sha256": "8943b7cde5d9e2d26edf78fe9fe3531cd50045c85bb17c3d95a472973bc7886b"
+  },
+  {
+    "patient_id": "sub-mindm394",
+    "source_path": "sub-mindm394/ses-placebo/anat/sub-mindm394_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm394_ses-placebo_T1w.nii.gz",
+    "sha256": "c3745e0b4c5485fd9a88e3900588a44945cb19f9a3e681c4301fd22b2f9165d5"
+  },
+  {
+    "patient_id": "sub-mindm396",
+    "source_path": "sub-mindm396/ses-placebo/anat/sub-mindm396_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm396_ses-placebo_T1w.nii.gz",
+    "sha256": "30dd5eb6831c8fc6e7e71959596ceedd1a773df8cb43988ab858cb81103d583e"
+  },
+  {
+    "patient_id": "sub-mindm401",
+    "source_path": "sub-mindm401/ses-placebo/anat/sub-mindm401_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm401_ses-placebo_T1w.nii.gz",
+    "sha256": "5903cec98270388d9bb29ea789c8acd8663593a68bbe127b3867b11e7f920017"
+  },
+  {
+    "patient_id": "sub-mindm402",
+    "source_path": "sub-mindm402/ses-placebo/anat/sub-mindm402_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm402_ses-placebo_T1w.nii.gz",
+    "sha256": "ed9f4ffd2df533d6c6b0d94096e7a05ab01fc4fb95de84ac5f9febc0404a6070"
+  },
+  {
+    "patient_id": "sub-mindm403",
+    "source_path": "sub-mindm403/ses-placebo/anat/sub-mindm403_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm403_ses-placebo_T1w.nii.gz",
+    "sha256": "c497cb905e644d508e160de7506c621035c1fbf6a6557215e577db114113de32"
+  },
+  {
+    "patient_id": "sub-mindm406",
+    "source_path": "sub-mindm406/ses-placebo/anat/sub-mindm406_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm406_ses-placebo_T1w.nii.gz",
+    "sha256": "df4af035b8ab437e62a723bc2d6c05795c21ab845926a5a516b3ce0b6ba7d90c"
+  },
+  {
+    "patient_id": "sub-mindm407",
+    "source_path": "sub-mindm407/ses-placebo/anat/sub-mindm407_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm407_ses-placebo_T1w.nii.gz",
+    "sha256": "a21c44b4c82ef12e7ec434fe0779643726292a38d30d8cea1ca65778400bb98a"
+  },
+  {
+    "patient_id": "sub-mindm409",
+    "source_path": "sub-mindm409/ses-placebo/anat/sub-mindm409_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm409_ses-placebo_T1w.nii.gz",
+    "sha256": "e7ea5778d9926be19f672b622b17912be238c494a4a3b5b5f8f0b83613bb2368"
+  },
+  {
+    "patient_id": "sub-mindm410",
+    "source_path": "sub-mindm410/ses-placebo/anat/sub-mindm410_ses-placebo_T1w.nii.gz",
+    "local_path": "mind/sub-mindm410_ses-placebo_T1w.nii.gz",
+    "sha256": "eea55b117807a5dce1112977be69f040d5dbdbbdb9ac95fa841a270789a0ab9b"
+  }
+]

@@ -1,0 +1,306 @@
+[
+  {
+    "session_id": "OAS1_0001_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0001_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0001_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0001_MR1/OAS1_0001_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "621279777f3712f67896889be37dd225c86aaab57887d8ca2c9ffcdafa78972a",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0001_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0001_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0001_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0001_MR1/OAS1_0001_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "cb479270bcfe3d380b0311a23af81d0e3d0c7b416d85e7c89d7ee2047af17ab5",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0003_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0003_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0003_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0003_MR1/OAS1_0003_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "0fb5c9abbfb8814a30ad548b789a4059ea3c1bb49453fb2a5c412283e3dfd00f",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0003_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0003_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0003_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0003_MR1/OAS1_0003_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "f7b3b68be4023e4b0afe9b60c5a6075a7ec3dba0f43aad20cb390c074738765d",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0010_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0010_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0010_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0010_MR1/OAS1_0010_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "fbf224b6ace81c4e16d09fc4c05eece7fde81cb0d13558c9f740a0140908ee65",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0010_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0010_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0010_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0010_MR1/OAS1_0010_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "2c70a2434a8140e1e298e682e444943021473ff2529112dccf6a36c8e4311839",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0013_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0013_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0013_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0013_MR1/OAS1_0013_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "14301d08b9c68ec8c9b1583dc7034acc5a86ce13cc4a77528d7dee0555a63c01",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0013_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0013_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0013_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0013_MR1/OAS1_0013_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "83738d1fde217f3f3f5df641c7aec65fbeb729dadafeb3e7769f5742ec21d459",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0015_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0015_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0015_MR1_mpr_n3_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0015_MR1/OAS1_0015_MR1_mpr_n3_anon_111_t88_gfc.img",
+    "sha256": "5717379b1dc56b4869d4e7d9cb22a5ef1ea2abe76a531148bd8e45699df6ac45",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0015_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0015_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0015_MR1_mpr_n3_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0015_MR1/OAS1_0015_MR1_mpr_n3_anon_111_t88_gfc.hdr",
+    "sha256": "5b0784e616002950214713b39ebb53ebcdb907c76910bbd74f83a5ea2c7718a7",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0016_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0016_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0016_MR1_mpr_n3_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0016_MR1/OAS1_0016_MR1_mpr_n3_anon_111_t88_gfc.img",
+    "sha256": "4d4ad7cf20a4705fa724c86858135efe1537454d25006ef7e39e77eb1d1430de",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0016_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0016_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0016_MR1_mpr_n3_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0016_MR1/OAS1_0016_MR1_mpr_n3_anon_111_t88_gfc.hdr",
+    "sha256": "86ab1b4fa46db79bee4d8d495df4645dc446170f19f71f3f1578410b700346b7",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0019_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0019_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0019_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0019_MR1/OAS1_0019_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "c00ab787bb97d049afeb7ca66761761709113d36922848dc27c699eaf3cc9b83",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0019_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0019_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0019_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0019_MR1/OAS1_0019_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "4fcd3f9e55d149efdfff5935f7dd8846556774146c64ba563695f81366fb7fbe",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0021_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0021_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0021_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0021_MR1/OAS1_0021_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "b5eca124d851dd95cc8da7d595ae956f5162e2bae6f524a05a70d2ab039212e0",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0021_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0021_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0021_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0021_MR1/OAS1_0021_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "c419ff20d49dd91a27174fd9ffbe5c4490c670654c888559c89df72a304abbe9",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0022_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0022_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0022_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0022_MR1/OAS1_0022_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "0980130f1265f881a1d07f024e637dedb8116dfe5e492a9cacdab46bad2112d5",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0022_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0022_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0022_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0022_MR1/OAS1_0022_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "0f355d8df7ff342a3792fab7db743cf1af000a4923fad62ba566d8a73489c3ef",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0023_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0023_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0023_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0023_MR1/OAS1_0023_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "2a7f1f9a9841f61472314907f4fdd26ab28bef19973366a885d06bdf459814f3",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0023_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0023_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0023_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0023_MR1/OAS1_0023_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "05e8300a4eb79076ec7a38b0a48a788ade838dac4f3d5cac6943c307ec885b7c",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0028_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0028_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0028_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0028_MR1/OAS1_0028_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "07f83d2f93124abfde37bb50b6fa8bbafe1ebfa9b7abee586d7dfb456dd8f585",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0028_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0028_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0028_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0028_MR1/OAS1_0028_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "363d770232078777bb9eda66bceecf3db6ed08fe3ab6099740516a18da548fcc",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0030_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0030_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0030_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0030_MR1/OAS1_0030_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "886a9a2b8145a32a80fbe616597a062e1fbc4e5d6ebe5a85681ebe0444bf1653",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0030_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0030_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0030_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0030_MR1/OAS1_0030_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "0492501ba6e2f73372e9422397454a89b3806c0195c38fcb9d1e52b0bd511267",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0031_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0031_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0031_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0031_MR1/OAS1_0031_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "10aaaf64ac16042c74ef78c89be25e5eae4146f5aea0e0c5603bd54dd52650f1",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0031_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0031_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0031_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0031_MR1/OAS1_0031_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "4dc3eee3de7b1ce4c1b797f9486f2f3f17d219be2f038fd488ef27c017513461",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0032_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0032_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0032_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0032_MR1/OAS1_0032_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "3a2f0b6e01700fb28f50230bfe830d9756998fb4a3c57fb29ce9336da8a76385",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0032_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0032_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0032_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0032_MR1/OAS1_0032_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "2573bf571f5c093a4516cf9a2927f8bff4e6df4cc8708b4b340030c8f848e637",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0033_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0033_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0033_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0033_MR1/OAS1_0033_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "54dfa9e281127eae18994c394cbbe7a3140027dc56a2e3488d537ee6f4fbe3c1",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0033_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0033_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0033_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0033_MR1/OAS1_0033_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "74eb4b4924cdcb6ffc53d873a668019d50ccd7d217874379002fd32678a6fb32",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0035_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0035_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0035_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0035_MR1/OAS1_0035_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "ade668996bbfab34d086a14e3d927ebf96edcfedc92b96ea69710e8e97f3720b",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0035_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0035_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0035_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0035_MR1/OAS1_0035_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "1b6a007f6bbd7178f43ec3de98b44eb467916b55d7ee848ce24ec10af17be3ed",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0039_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0039_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0039_MR1_mpr_n3_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0039_MR1/OAS1_0039_MR1_mpr_n3_anon_111_t88_gfc.img",
+    "sha256": "1f737048f492bfdef64e0bed2e85952c9c1f2bb2a68be9bd54765a75b38b1800",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0039_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0039_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0039_MR1_mpr_n3_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0039_MR1/OAS1_0039_MR1_mpr_n3_anon_111_t88_gfc.hdr",
+    "sha256": "042a851ed7299748a88597e4543e26e14dec4edc715e6e257a62b62f91d65925",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0041_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0041_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0041_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0041_MR1/OAS1_0041_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "4d529348b4cb22599689e655f72ace713743767ee5cd502937677f3bc2c49bf2",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0041_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0041_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0041_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0041_MR1/OAS1_0041_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "9fae1f6ba69f1794da1d8aab0354ec6b1b158b6760d7856a8e0b6c6f2c59c77c",
+    "bytes": 348
+  },
+  {
+    "session_id": "OAS1_0042_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0042_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0042_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "local_path": "oasis/OAS1_0042_MR1/OAS1_0042_MR1_mpr_n4_anon_111_t88_gfc.img",
+    "sha256": "f542259ed6cd94bd56f537dd6ff6907d6f62c0b3dd3b8631fca48ffa128c938a",
+    "bytes": 12886016
+  },
+  {
+    "session_id": "OAS1_0042_MR1",
+    "archive_url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc1.tar.gz",
+    "archive_member": "disc1/OAS1_0042_MR1/PROCESSED/MPRAGE/T88_111/OAS1_0042_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "local_path": "oasis/OAS1_0042_MR1/OAS1_0042_MR1_mpr_n4_anon_111_t88_gfc.hdr",
+    "sha256": "11df86fca3c4ea1715ef2286fd40fbfc8c89600f2db5968bfff6fb00e187797a",
+    "bytes": 348
+  }
+]

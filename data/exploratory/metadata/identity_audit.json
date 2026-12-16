@@ -1,0 +1,35 @@
+{
+  "original_rows": 300,
+  "unique_original_participant_ids": 300,
+  "prefix_diagnostic_counts": {
+    "CN": {
+      "b": 61,
+      "c": 3,
+      "m": 3,
+      "o": 168
+    },
+    "DAT": {
+      "b": 0,
+      "c": 0,
+      "m": 1,
+      "o": 0
+    },
+    "MCI": {
+      "b": 6,
+      "c": 0,
+      "m": 41,
+      "o": 5
+    }
+  },
+  "overlapping_numeric_suffixes_b_o": 69,
+  "same_age_sex_moca_for_overlapping_b_o": 0,
+  "original_protocol": "https://link.springer.com/article/10.1186/s12883-019-1294-6",
+  "protocol_evidence": "The Drug Study Participants section states that drug study participants do not participate in the main study.",
+  "renewal_protocol": "https://www.medrxiv.org/content/10.1101/2025.11.10.25339905v1.full",
+  "renewal_evidence": "Research-diagnosed MCI participants are referred from collaborating studies including MichiganADRC.",
+  "interpretation": "Use complete original BIDS participant IDs. Do not merge identifiers by numeric suffix. No published prefix-to-identity crosswalk was located; independent original participantIDs are assumed as in the source release. Cross-file and selected-pixel duplicate checks run before splitting.",
+  "limitations": [
+    "Prefix recruitment differs strongly by diagnosis. Prefix names never become input features, but imaging/recruitment confounding can remain.",
+    "Exact neuropsychological diagnosis/assessment dates and interval relative to MRI are unavailable."
+  ]
+}
